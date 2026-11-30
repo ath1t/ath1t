@@ -6,32 +6,45 @@
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=860&lines=ath1t%40github%3A~%24+whoami;Building+responsive+interfaces+that+feel+alive;Automating+everything+worth+automating;Shipping+on+Vercel%2C+Cloudflare+and+GitHub+Actions;Turning+ideas+into+working+software." alt="Animated typing introduction"/>
 </a>
 
-<br/><br/>
-
-<a href="https://ath1t-mysub.vercel.app"><img src="https://img.shields.io/badge/Live_Demo-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" alt="Live demo"/></a>
-<a href="https://ath1t.github.io"><img src="https://img.shields.io/badge/CLI_Portfolio-1F2937?style=for-the-badge&logo=gnometerminal&logoColor=white" alt="CLI portfolio"/></a>
-<a href="mailto:htunthitoo@outlook.com"><img src="https://img.shields.io/badge/Get_in_Touch-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white" alt="Email"/></a>
-
 </div>
 
-<br/>
+```bash
+ath1t@github:~$ ./links.sh --open
+```
 
 <div align="center">
 
-```
- ┌──────────────────────────────────────────────────────────┐
- │  $ cat now.txt                                           │
- │  > building  ·  web apps & automation tools              │
- │  > learning  ·  cloud infrastructure                     │
- │  > shipping  ·  a scheduled proxy aggregator every 3h    │
- └──────────────────────────────────────────────────────────┘
-```
+<a href="https://ath1t-mysub.vercel.app"><img src="https://img.shields.io/badge/[ LIVE_DEMO ]-1F2937?style=for-the-badge&labelColor=0D1117&color=A78BFA" alt="Live demo"/></a>
+<a href="https://ath1t.github.io"><img src="https://img.shields.io/badge/[ CLI_PORTFOLIO ]-1F2937?style=for-the-badge&labelColor=0D1117&color=A78BFA" alt="CLI portfolio"/></a>
+<a href="mailto:htunthitoo@outlook.com"><img src="https://img.shields.io/badge/[ EMAIL ]-1F2937?style=for-the-badge&labelColor=0D1117&color=A78BFA" alt="Email"/></a>
 
 </div>
 
 ---
 
-## `01 // ABOUT`
+```bash
+ath1t@github:~$ neofetch
+```
+
+```text
+            ▄▄▄▄▄▄▄▄            ath1t@github
+         ▄█████████████▄       ─────────────────────────
+       ▄███▀▀▀▀▀▀▀▀▀███▄       OS        : Linux (Ubuntu)
+      ███▀           ▀███      Role      : Frontend Dev
+     ███    ▄▄▄▄▄▄▄    ███     Automation: Python
+     ███   █████████   ███     Deploy    : Vercel · Cloudflare
+     ███    ▀▀▀▀▀▀▀    ███     Tools     : Git · Docker · Actions
+      ███▄           ▄███      Editor    : VS Code
+       ▀███▄▄▄▄▄▄▄▄▄███▀       Mindset   : Build useful things.
+         ▀█████████████▀                    Keep improving.
+            ▀▀▀▀▀▀▀▀
+```
+
+---
+
+```bash
+ath1t@github:~$ cat about.yaml
+```
 
 ```yaml
 name: Thio
@@ -46,41 +59,20 @@ into:
   - Linux & open source
   - UI/UX engineering
   - Video production
-motto: "Build useful things. Keep improving."
+status: "Always learning. Always building."
 ```
 
 ---
 
-## `02 // STACK`
+```bash
+ath1t@github:~$ ls -la ~/stack/
+```
 
-<table>
-<tr>
-<td width="33%" valign="top">
-
-### 🎨 Frontend
-Responsive, accessible interfaces with motion that means something.
-
-`React` `TypeScript` `JavaScript` `Tailwind`
-
-</td>
-<td width="33%" valign="top">
-
-### ⚙️ Automation
-Python scripts and pipelines that run while I sleep.
-
-`Python` `REST APIs` `GitHub Actions` `Cron`
-
-</td>
-<td width="33%" valign="top">
-
-### 🚀 Deployment
-From first commit to production without the friction.
-
-`Vercel` `Cloudflare` `Linux` `Docker`
-
-</td>
-</tr>
-</table>
+```text
+drwxr-xr-x  frontend/      React · TypeScript · JavaScript · Tailwind
+drwxr-xr-x  automation/    Python · REST APIs · GitHub Actions · Cron
+drwxr-xr-x  deployment/    Vercel · Cloudflare · Linux · Docker
+```
 
 <div align="center">
 
@@ -92,7 +84,24 @@ From first commit to production without the friction.
 
 ---
 
-## `03 // FEATURED_BUILDS`
+```bash
+ath1t@github:~$ git log --oneline --featured
+```
+
+```text
+a1f3c09 (HEAD -> main, origin/main) Spotlight: MySub
+        Proxy aggregator · GeoIP filtering · updates every 3h via Actions
+        → github.com/ath1t/mysub  |  ath1t-mysub.vercel.app
+
+b7e2d41 Canva Linux App
+        Linux-focused Canva application
+
+c94a0be Loves Me Not
+        Personal interactive web experience
+
+d03f8e7 Flirt Fast
+        Interactive web experiment
+```
 
 <div align="center">
 
@@ -111,24 +120,32 @@ From first commit to production without the friction.
 
 </div>
 
-> **Spotlight: MySub**
-> An automated public proxy subscription aggregator with country-based lists, GeoIP filtering, and updates every 3 hours on GitHub Actions.
->
-> `Python` · `GitHub Actions` · `Vercel` · [Repo](https://github.com/ath1t/mysub) · [Live](https://ath1t-mysub.vercel.app)
+```bash
+ath1t@github:~$ ls ~/projects/ | column
+```
 
-| Project | What it is |
-|---|---|
-| 🐧 Canva Linux App | Linux-focused Canva application |
-| 💜 Loves Me Not | Personal interactive web experience |
-| ⚡ Flirt Fast | Interactive web experiment |
-| 💡 LED Sign Board | Browser-based LED signboard PWA |
-| 🎵 Virtual iPod Classic | Retro music-player experience |
-| 🖥️ Pyaw | Terminal-inspired interactive web experience |
-| 💌 For Ngal Ngal | Personal interactive invitation site |
+```text
+canva-linux-app     flirt_fast          led-sign-board
+loves-me-not        mysub               for-ngal-ngal
+pyaw                virtual-ipod-classic
+```
 
 ---
 
-## `04 // ACTIVITY`
+```bash
+ath1t@github:~$ htop --sort=activity
+```
+
+```text
+ CPU  [||||||||||||||||||||||||||||||||           62%]   Tasks: 7, 42 thr
+ MEM  [|||||||||||||||                            41%]   Load avg: 0.42
+ ──────────────────────────────────────────────────────────────────────
+  PID  USER    PRI   CPU%  COMMAND
+  101  ath1t   20    38.2  github-actions --schedule "0 */3 * * *"
+  214  ath1t   20    21.0  mysub-geoip --filter country
+  307  ath1t   20    12.7  vercel deploy --prod
+  418  ath1t   20     6.1  python automation.py
+```
 
 <div align="center">
 
@@ -157,29 +174,32 @@ From first commit to production without the friction.
 
 ---
 
-## `05 // CONNECT`
+```bash
+ath1t@github:~$ ssh connect@thio --port 22
+```
+
+```text
+Connecting to thio...
+Connection established.
+
+Thanks for visiting my workspace.
+Got an idea, a bug, or something to build together?
+Drop a message. See you in the next commit.
+```
 
 <div align="center">
 
-Got an idea, a bug, or a reason to build something together? Say hi.
-
-<br/>
-
 <a href="mailto:htunthitoo@outlook.com">
-<img src="https://img.shields.io/badge/Email_Me-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white" alt="Email"/>
+<img src="https://img.shields.io/badge/[ EMAIL_ME ]-1F2937?style=for-the-badge&labelColor=0D1117&color=A78BFA" alt="Email"/>
 </a>
 <a href="https://github.com/ath1t">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+<img src="https://img.shields.io/badge/[ GITHUB ]-1F2937?style=for-the-badge&labelColor=0D1117&color=A78BFA" alt="GitHub"/>
 </a>
 
 <br/><br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=2500&pause=1000&color=A78BFA&center=true&vCenter=true&width=600&lines=Connection+established.;Thanks+for+visiting+my+workspace.;See+you+in+the+next+commit." alt="Animated closing message"/>
-
-<br/>
-
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" width="100%" alt="Animated footer"/>
 
-<sub>Designed with curiosity. Built with code. — ath1t</sub>
+<sub>logout · session closed · ath1t</sub>
 
 </div>
