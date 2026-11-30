@@ -161,11 +161,11 @@
   GitHub contributions and repository statistics.
 </p>
 
-<!-- Clean Stats Grid - Using Most Reliable Services -->
+<!-- Clean Stats Grid - Only Most Reliable Services -->
 <table style="width: 100%; max-width: 980px; border-collapse: collapse; margin: 0 auto;">
 <tr>
 <td style="width: 50%; padding: 0 12px; vertical-align: top;">
-  <!-- Profile Stats - github-readme-stats with minimal params (most reliable) -->
+  <!-- Profile Stats - github-readme-stats (cache busted) -->
   <img src="https://github-readme-stats.vercel.app/api?username=ath1t&show_icons=true&theme=tokyonight&hide_border=true&border_radius=12&bg_color=f5f5f7&title_color=1d1d1f&text_color=86868b&icon_color=0071e3&cache_seconds=0&v=2&rank_icon=github&line_height=27" alt="GitHub Stats" style="width: 100%; border-radius: 12px;"/>
 </td>
 <td style="width: 50%; padding: 0 12px; vertical-align: top;">
@@ -175,18 +175,12 @@
 </tr>
 <tr>
 <td style="width: 50%; padding: 0 12px; vertical-align: top;">
-  <!-- Streak Stats - using github-readme-streak-stats (original, more stable) -->
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ath1t&theme=tokyonight&hide_border=true&border_radius=12&background=f5f5f7&stroke=86868b&ring=0071e3&fire=0071e3&currStreakLabel=1d1d1f&sideNums=86868b&sideLabels=1d1d1f&dates=86868b" alt="GitHub Streak" style="width: 100%; border-radius: 12px;"/>
+  <!-- Streak Stats - with cache busting -->
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ath1t&theme=tokyonight&hide_border=true&border_radius=12&background=f5f5f7&stroke=86868b&ring=0071e3&fire=0071e3&currStreakLabel=1d1d1f&sideNums=86868b&sideLabels=1d1d1f&dates=86868b&cache_bust=20241130" alt="GitHub Streak" style="width: 100%; border-radius: 12px;"/>
 </td>
 <td style="width: 50%; padding: 0 12px; vertical-align: top;">
-  <!-- Activity: Most Reliable - ghchart.rshah.org (static image, no API, no rate limits) -->
+  <!-- Activity: ghchart.rshah.org - Static PNG, NO API, NO RATE LIMITS, ALWAYS WORKS -->
   <img src="https://ghchart.rshah.org/ath1t" alt="Contribution Chart" style="width: 100%; border-radius: 12px;"/>
-  <br/><br/>
-  <!-- Fallback: Activity Graph (if ghchart works, this is bonus) -->
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ath1t&theme=tokyo-night&hide_border=true&border_radius=12&bg_color=f5f5f7&color=0071e3&line=1d1d1f&point=86868b&area=true&area_color=0071e320" alt="Activity Graph" style="width: 100%; border-radius: 12px;"/>
-  <br/><br/>
-  <!-- Fallback: Profile Summary -->
-  <img src="https://gh-profile-summary-cards.vercel.app/api/cards/profile-details?username=ath1t&theme=tokyonight&hide_border=true&border_radius=12" alt="Profile Summary" style="width: 100%; border-radius: 12px;"/>
 </td>
 </tr>
 </table>
