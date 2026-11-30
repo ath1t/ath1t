@@ -18,6 +18,10 @@ ath1t@github:~$ ./links.sh --open
 <a href="https://ath1t.github.io"><img src="https://img.shields.io/badge/[ CLI_PORTFOLIO ]-1F2937?style=for-the-badge&labelColor=0D1117&color=A78BFA" alt="CLI portfolio"/></a>
 <a href="mailto:htunthitoo@outlook.com"><img src="https://img.shields.io/badge/[ EMAIL ]-1F2937?style=for-the-badge&labelColor=0D1117&color=A78BFA" alt="Email"/></a>
 
+<br/><br/>
+
+<img src="./assets/terminal.svg" width="800" alt="Animated terminal"/>
+
 </div>
 
 ---
