@@ -68,7 +68,13 @@ Refreshed every three hours with GitHub Actions. Served on Vercel.
 
 <h2>Activity.</h2>
 
-<img src="https://github-readme-stats.vercel.app/api?username=ath1t&show_icons=true&theme=default&hide_border=true&border_radius=18&include_all_commits=true&bg_color=f5f5f7&title_color=1d1d1f&text_color=6e6e73&icon_color=0071e3" height="170" alt="GitHub stats"/>
+<p>
+<img src="https://img.shields.io/github/followers/ath1t?style=flat-square&logo=github&label=Followers&color=0071e3&labelColor=f5f5f7" alt="Followers"/>
+<img src="https://img.shields.io/github/stars/ath1t/mysub?style=flat-square&logo=github&label=MySub%20Stars&color=0071e3&labelColor=f5f5f7" alt="MySub stars"/>
+<img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fath1t&query=%24.public_repos&label=Public%20Repos&style=flat-square&logo=github&color=0071e3&labelColor=f5f5f7" alt="Public repos"/>
+</p>
+
+<img src="https://github-readme-stats.vercel.app/api?username=ath1t&show_icons=true&theme=default&hide_border=true&border_radius=18&include_all_commits=true&bg_color=f5f5f7&title_color=1d1d1f&text_color=6e6e73&icon_color=0071e3&cache_seconds=86400&v=2" height="170" alt="GitHub stats"/>
 
 </div>
 
