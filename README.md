@@ -176,7 +176,14 @@
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=ath1t&theme=tokyonight&hide_border=true&border_radius=12&background=f5f5f7&stroke=86868b&ring=0071e3&fire=0071e3&currStreakLabel=1d1d1f&sideNums=86868b&sideLabels=1d1d1f&dates=86868b" alt="GitHub Streak" style="width: 100%; border-radius: 12px;"/>
 </td>
 <td style="width: 50%; padding: 0 12px; vertical-align: top;">
+  <!-- Primary: Activity Graph (requires public profile + contributions) -->
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=ath1t&theme=tokyo-night&hide_border=true&border_radius=12&bg_color=f5f5f7&color=0071e3&line=1d1d1f&point=86868b&area=true&area_color=0071e320" alt="Activity Graph" style="width: 100%; border-radius: 12px;"/>
+  <br/><br/>
+  <!-- Fallback 1: Contribution Calendar (works with public profile only) -->
+  <img src="https://github-readme-stats.vercel.app/api?username=ath1t&show_icons=false&theme=tokyonight&hide_border=true&border_radius=12&bg_color=f5f5f7&title_color=1d1d1f&text_color=86868b&icon_color=0071e3&cache_seconds=1800&v=2&include_all_commits=true&count_private=true&custom_title=Contribution%20Calendar" alt="Contribution Calendar" style="width: 100%; border-radius: 12px;"/>
+  <br/><br/>
+  <!-- Fallback 2: GitHub Profile Summary Cards (alternative service) -->
+  <img src="https://gh-profile-summary-cards.vercel.app/api/cards/profile-details?username=ath1t&theme=tokyonight&hide_border=true&border_radius=12" alt="Profile Summary" style="width: 100%; border-radius: 12px;"/>
 </td>
 </tr>
 </table>
