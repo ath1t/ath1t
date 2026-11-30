@@ -6,13 +6,7 @@
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=860&lines=ath1t%40github%3A~%24+whoami;Building+responsive+interfaces+that+feel+alive;Automating+everything+worth+automating;Shipping+on+Vercel%2C+Cloudflare+and+GitHub+Actions;Turning+ideas+into+working+software." alt="Animated typing introduction"/>
 </a>
 
-</div>
-
-```bash
-ath1t@github:~$ ./links.sh --open
-```
-
-<div align="center">
+<br/><br/>
 
 <a href="https://ath1t-mysub.vercel.app"><img src="https://img.shields.io/badge/[ LIVE_DEMO ]-1F2937?style=for-the-badge&labelColor=0D1117&color=A78BFA" alt="Live demo"/></a>
 <a href="https://ath1t.github.io"><img src="https://img.shields.io/badge/[ CLI_PORTFOLIO ]-1F2937?style=for-the-badge&labelColor=0D1117&color=A78BFA" alt="CLI portfolio"/></a>
@@ -124,32 +118,7 @@ d03f8e7 Flirt Fast
 
 </div>
 
-```bash
-ath1t@github:~$ ls ~/projects/ | column
-```
-
-```text
-canva-linux-app     flirt_fast          led-sign-board
-loves-me-not        mysub               for-ngal-ngal
-pyaw                virtual-ipod-classic
-```
-
 ---
-
-```bash
-ath1t@github:~$ htop --sort=activity
-```
-
-```text
- CPU  [||||||||||||||||||||||||||||||||           62%]   Tasks: 7, 42 thr
- MEM  [|||||||||||||||                            41%]   Load avg: 0.42
- ──────────────────────────────────────────────────────────────────────
-  PID  USER    PRI   CPU%  COMMAND
-  101  ath1t   20    38.2  github-actions --schedule "0 */3 * * *"
-  214  ath1t   20    21.0  mysub-geoip --filter country
-  307  ath1t   20    12.7  vercel deploy --prod
-  418  ath1t   20     6.1  python automation.py
-```
 
 <div align="center">
 
