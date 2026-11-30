@@ -54,7 +54,7 @@
 <br/>
 
 <!-- MySub Card - Clean Tokyo Night (Closest to Apple Dark) -->
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=ath1t&repo=mysub&theme=tokyonight&hide_border=true&border_radius=12&title_color=1d1d1f&text_color=86868b&icon_color=0071e3&bg_color=f5f5f7&show_owner=true&description_lines_count=2&cache_seconds=0" width="520" alt="MySub" style="border-radius: 12px;"/>
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=ath1t&repo=mysub&theme=tokyonight&hide_border=true&border_radius=12&title_color=1d1d1f&text_color=86868b&icon_color=0071e3&bg_color=f5f5f7&show_owner=true&description_lines_count=2" width="520" alt="MySub" style="border-radius: 12px;"/>
 
 </div>
 
@@ -71,21 +71,21 @@
 <tr>
 <td style="width: 33.33%; padding: 0 16px; vertical-align: top; text-align: center;">
   <a href="https://github.com/ath1t/canva-linux-app" style="text-decoration: none;">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=ath1t&repo=canva-linux-app&theme=tokyonight&hide_border=true&border_radius=10&title_color=1d1d1f&text_color=86868b&icon_color=0071e3&bg_color=f5f5f7&cache_seconds=0" width="100%" max-width="300" alt="Canva Linux App" style="border-radius: 10px; display: block; margin: 0 auto 12px;"/>
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=ath1t&repo=canva-linux-app&theme=tokyonight&hide_border=true&border_radius=10&title_color=1d1d1f&text_color=86868b&icon_color=0071e3&bg_color=f5f5f7" width="100%" max-width="300" alt="Canva Linux App" style="border-radius: 10px; display: block; margin: 0 auto 12px;"/>
   </a>
   <p style="font-size: 17px; font-weight: 600; color: #1d1d1f; letter-spacing: -0.01em; margin: 0 0 4px;">Canva Linux App</p>
   <p style="font-size: 15px; font-weight: 400; color: #86868b; letter-spacing: 0.005em; margin: 0;">A Linux-focused Canva desktop application</p>
 </td>
 <td style="width: 33.33%; padding: 0 16px; vertical-align: top; text-align: center;">
   <a href="https://github.com/ath1t/Loves_me_not" style="text-decoration: none;">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=ath1t&repo=Loves_me_not&theme=tokyonight&hide_border=true&border_radius=10&title_color=1d1d1f&text_color=86868b&icon_color=0071e3&bg_color=f5f5f7&cache_seconds=0" width="100%" max-width="300" alt="Loves Me Not" style="border-radius: 10px; display: block; margin: 0 auto 12px;"/>
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=ath1t&repo=Loves_me_not&theme=tokyonight&hide_border=true&border_radius=10&title_color=1d1d1f&text_color=86868b&icon_color=0071e3&bg_color=f5f5f7" width="100%" max-width="300" alt="Loves Me Not" style="border-radius: 10px; display: block; margin: 0 auto 12px;"/>
   </a>
   <p style="font-size: 17px; font-weight: 600; color: #1d1d1f; letter-spacing: -0.01em; margin: 0 0 4px;">Loves Me Not</p>
   <p style="font-size: 15px; font-weight: 400; color: #86868b; letter-spacing: 0.005em; margin: 0;">An interactive personal web experience</p>
 </td>
 <td style="width: 33.33%; padding: 0 16px; vertical-align: top; text-align: center;">
   <a href="https://github.com/ath1t/flirt_fast" style="text-decoration: none;">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=ath1t&repo=flirt_fast&theme=tokyonight&hide_border=true&border_radius=10&title_color=1d1d1f&text_color=86868b&icon_color=0071e3&bg_color=f5f5f7&cache_seconds=0" width="100%" max-width="300" alt="Flirt Fast" style="border-radius: 10px; display: block; margin: 0 auto 12px;"/>
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=ath1t&repo=flirt_fast&theme=tokyonight&hide_border=true&border_radius=10&title_color=1d1d1f&text_color=86868b&icon_color=0071e3&bg_color=f5f5f7" width="100%" max-width="300" alt="Flirt Fast" style="border-radius: 10px; display: block; margin: 0 auto 12px;"/>
   </a>
   <p style="font-size: 17px; font-weight: 600; color: #1d1d1f; letter-spacing: -0.01em; margin: 0 0 4px;">Flirt Fast</p>
   <p style="font-size: 15px; font-weight: 400; color: #86868b; letter-spacing: 0.005em; margin: 0;">An interactive web experiment</p>
@@ -165,25 +165,28 @@
 <table style="width: 100%; max-width: 980px; border-collapse: collapse; margin: 0 auto;">
 <tr>
 <td style="width: 50%; padding: 0 12px; vertical-align: top;">
-  <img src="https://github-readme-stats.vercel.app/api?username=ath1t&show_icons=true&theme=tokyonight&hide_border=true&border_radius=12&include_all_commits=true&count_private=true&bg_color=f5f5f7&title_color=1d1d1f&text_color=86868b&icon_color=0071e3&cache_seconds=0&v=2&rank_icon=github&line_height=27" alt="GitHub Stats" style="width: 100%; border-radius: 12px;"/>
+  <!-- Profile Stats - using gh-profile-summary-cards (more reliable) -->
+  <img src="https://gh-profile-summary-cards.vercel.app/api/cards/profile-details?username=ath1t&theme=tokyonight&hide_border=true&border_radius=12" alt="GitHub Stats" style="width: 100%; border-radius: 12px;"/>
 </td>
 <td style="width: 50%; padding: 0 12px; vertical-align: top;">
+  <!-- Top Languages - using github-readme-stats (usually OK for langs only) -->
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ath1t&layout=compact&theme=tokyonight&hide_border=true&border_radius=12&bg_color=f5f5f7&title_color=1d1d1f&text_color=86868b&cache_seconds=0&v=2&langs_count=8&size_weight=0.5&count_weight=0.5" alt="Top Languages" style="width: 100%; border-radius: 12px;"/>
 </td>
 </tr>
 <tr>
 <td style="width: 50%; padding: 0 12px; vertical-align: top;">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ath1t&theme=tokyonight&hide_border=true&border_radius=12&background=f5f5f7&stroke=86868b&ring=0071e3&fire=0071e3&currStreakLabel=1d1d1f&sideNums=86868b&sideLabels=1d1d1f&dates=86868b&cache_reject=20241130" alt="GitHub Streak" style="width: 100%; border-radius: 12px;"/>
+  <!-- Streak - using alternative service -->
+  <img src="https://streak-stats.demolab.com/?user=ath1t&theme=tokyonight&hide_border=true&border_radius=12&background=f5f5f7&stroke=86868b&ring=0071e3&fire=0071e3&currStreakLabel=1d1d1f&sideNums=86868b&sideLabels=1d1d1f&dates=86868b" alt="GitHub Streak" style="width: 100%; border-radius: 12px;"/>
 </td>
 <td style="width: 50%; padding: 0 12px; vertical-align: top;">
-  <!-- Primary: Activity Graph (requires public profile + contributions) -->
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ath1t&theme=tokyo-night&hide_border=true&border_radius=12&bg_color=f5f5f7&color=0071e3&line=1d1d1f&point=86868b&area=true&area_color=0071e320&cache_reject=20241130" alt="Activity Graph" style="width: 100%; border-radius: 12px;"/>
+  <!-- Activity Graph - primary -->
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ath1t&theme=tokyo-night&hide_border=true&border_radius=12&bg_color=f5f5f7&color=0071e3&line=1d1d1f&point=86868b&area=true&area_color=0071e320" alt="Activity Graph" style="width: 100%; border-radius: 12px;"/>
   <br/><br/>
-  <!-- Fallback 1: Contribution Calendar (works with public profile only) -->
-  <img src="https://github-readme-stats.vercel.app/api?username=ath1t&show_icons=false&theme=tokyonight&hide_border=true&border_radius=12&bg_color=f5f5f7&title_color=1d1d1f&text_color=86868b&icon_color=0071e3&cache_seconds=0&v=2&include_all_commits=true&count_private=true&custom_title=Contribution%20Calendar&cache_reject=20241130" alt="Contribution Calendar" style="width: 100%; border-radius: 12px;"/>
+  <!-- Fallback: GitHub Contribution Calendar (native, no external service) -->
+  <img src="https://ghchart.rshah.org/ath1t" alt="Contribution Chart" style="width: 100%; border-radius: 12px;"/>
   <br/><br/>
-  <!-- Fallback 2: GitHub Profile Summary Cards (alternative service) -->
-  <img src="https://gh-profile-summary-cards.vercel.app/api/cards/profile-details?username=ath1t&theme=tokyonight&hide_border=true&border_radius=12&cache_reject=20241130" alt="Profile Summary" style="width: 100%; border-radius: 12px;"/>
+  <!-- Fallback 2: Profile Summary Cards -->
+  <img src="https://gh-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ath1t&theme=tokyonight&hide_border=true&border_radius=12" alt="Repos per Language" style="width: 100%; border-radius: 12px;"/>
 </td>
 </tr>
 </table>
