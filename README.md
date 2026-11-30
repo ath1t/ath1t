@@ -1,6 +1,6 @@
 <div align="center">
 
-# Thio
+# Hi Guys 👋 
 
 **Frontend developer. Python automation. Tools that just work.**
 
