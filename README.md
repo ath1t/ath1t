@@ -3,7 +3,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:161B22,100:2563EB&height=200&section=header&text=Thio&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Developer%20%7C%20Creator%20%7C%20Tech%20Enthusiast&descAlignY=58&descSize=16" width="100%" />
 
-### Building things for the web, automation, and everyday life.
+# Building things for the web, automation, and everyday life.
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/ath1t)
 [![Email](https://img.shields.io/badge/Email-0078D4?style=flat-square&logo=microsoftoutlook&logoColor=white)](mailto:htunthitoo@outlook.com)
@@ -13,7 +13,7 @@
 
 ---
 
-## About Me
+# About Me
 
 I'm a developer and content creator interested in building useful digital products, automating workflows, and exploring new technologies.
 
@@ -22,7 +22,7 @@ I'm a developer and content creator interested in building useful digital produc
 - Exploring Linux, networking, and self-hosted services.
 - Prefer simple, efficient, and open-source solutions.
 
-## Featured Projects
+# Featured Projects
 
 | Project | Description | Links |
 |---|---|---|
@@ -34,7 +34,7 @@ I'm a developer and content creator interested in building useful digital produc
 | **Virtual iPod Classic** | Retro-inspired virtual music player. | [Repository](https://github.com/ath1t) |
 | **Pyaw** | Terminal-style interactive web experience. | [GitHub](https://github.com/ath1t) |
 
-## Technologies & Tools
+# Technologies & Tools
 
 <div align="center">
 
@@ -42,7 +42,7 @@ I'm a developer and content creator interested in building useful digital produc
 
 </div>
 
-## GitHub Activity
+# GitHub Activity
 
 <div align="center">
 
