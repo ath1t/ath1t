@@ -1,5 +1,7 @@
 # ath1t — Player 1
 
+![Animated 8-bit runner](assets/runner.svg)
+
 ```text
 LEVEL 1  Automation ........ MySub
 LEVEL 2  PWA ............... LED Sign Board
@@ -19,6 +21,8 @@ https://github.com/ath1t/led-signboard
 https://github.com/ath1t/canva-linux-app
 
 **Side quests** — MBTI tester, typing tutor, WorldSign, random layouts, mini games.
+
+![Animated quest progress](assets/quests.svg)
 
 ## Power-ups
 Python · JavaScript · TypeScript · HTML/CSS · GitHub Actions · Cloudflare · Vercel · Linux · Docker
