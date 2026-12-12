@@ -1,60 +1,66 @@
-# ath1t — Player 1
+# Thio
 
-![Animated 8-bit runner](assets/runner.svg)
+Software developer building practical web tools, installable PWAs, automation systems, and digital products.
 
-```text
-LEVEL 1  Automation ........ MySub
-LEVEL 2  PWA ............... LED Sign Board
-LEVEL 3  Linux ............. Canva Linux App
-BONUS    Experiments ....... MBTI / Typing / WorldSign / Layouts / Games
-```
+Based in Myanmar. Focused on complete, maintainable implementations, free and open-source software where possible, and honest, verified claims about what a product can do.
 
-## Quest log
+## Core stack
 
-**MySub** — Six-hour automated aggregator with country lists, GeoIP filtering, deduplication, DNS/TCP health checks, latency ranking, and public Base64/plain-text outputs.
-https://github.com/ath1t/mysub
+Python · JavaScript · TypeScript · HTML · CSS · GitHub Actions · Cloudflare · Vercel · Linux · Docker
 
-**LED Sign Board** — Responsive offline PWA for LED-style text, Myanmar/English.
-https://github.com/ath1t/led-signboard
+## Featured projects
 
-**Canva Linux App** — Linux desktop experiment for Canva workflows.
-https://github.com/ath1t/canva-linux-app
+### MySub
+Automated public subscription aggregator with country-specific outputs, GeoIP filtering, deduplication, DNS/TCP health checks, latency ranking, top-100 output, and Base64/plain-text public endpoints. Updates every six hours through GitHub Actions, with a live web dashboard.
 
-**Side quests** — MBTI tester, typing tutor, WorldSign, random layouts, mini games.
+[Repository](https://github.com/ath1t/mysub) · [Live dashboard](https://ath1t-mysub.vercel.app)
 
-![Animated quest progress](assets/quests.svg)
+### LED Sign Board
+Responsive, offline-capable LED text signboard PWA with Myanmar/English support and local storage.
 
-## Player stats
+[Repository](https://github.com/ath1t/led-signboard)
+
+### Canva Linux App
+Linux-focused desktop application experiment for Canva workflows.
+
+[Repository](https://github.com/ath1t/canva-linux-app)
+
+## Additional work
+
+- [MBTI tester](https://github.com/ath1t/my-mbti-test)
+- [Typing tutor](https://github.com/ath1t/flirt_fast)
+- [WorldSign](https://github.com/ath1t/WorldSign)
+- [Layout Spark](https://github.com/ath1t/layout-spark)
+- [Loves Me Not](https://github.com/ath1t/Loves_me_not)
+
+## Areas of interest
+
+- Web applications and progressive web apps
+- Automation and developer tooling
+- Linux and open-source software
+- Networking, DNS, and connectivity tools
+- Video production and content creation
+- Retro digital interfaces and product design
+
+## GitHub activity
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=ath1t&show_icons=true&theme=tokyonight&hide_border=true&bg_color=120826&title_color=a855f7&icon_color=22c55e&text_color=e2e8f0" alt="ath1t GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ath1t&layout=compact&theme=tokyonight&hide_border=true&bg_color=120826&title_color=a855f7&text_color=e2e8f0" alt="ath1t top languages" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ath1t&show_icons=true&theme=default&hide_border=true&title_color=6d28d9&icon_color=16a34a&text_color=334155" alt="GitHub statistics" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ath1t&layout=compact&theme=default&hide_border=true&title_color=6d28d9&text_color=334155" alt="Most used languages" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=ath1t&theme=tokyonight&hide_border=true&background=120826&ring=a855f7&fire=facc15&currStreakLabel=a855f7" alt="ath1t contribution streak" />
-</p>
-
-## Activity tracker
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ath1t&theme=tokyo-night&hide_border=true&bg_color=120826&color=e2e8f0&line=a855f7&point=22c55e&area=true&area_color=7c3aed" alt="ath1t GitHub activity graph" />
-</p>
-
-## Trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=ath1t&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=1&column=7" alt="ath1t GitHub trophies" />
+  <img src="https://streak-stats.demolab.com?user=ath1t&theme=default&hide_border=true&ring=6d28d9&fire=f59e0b&currStreakLabel=6d28d9" alt="Contribution streak" />
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=ath1t&style=for-the-badge&color=7c3aed&label=PROFILE+VIEWS" alt="Profile views" />
-  <img src="https://img.shields.io/github/followers/ath1t?style=for-the-badge&color=22c55e&label=FOLLOWERS" alt="GitHub followers" />
-  <img src="https://img.shields.io/badge/FOCUS-Automation%20%7C%20PWA%20%7C%20Linux-a855f7?style=for-the-badge" alt="Focus areas" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ath1t&theme=minimal&hide_border=true&color=334155&line=6d28d9&point=16a34a&area=true&area_color=ddd6fe" alt="GitHub activity graph" />
 </p>
 
-## Power-ups
-Python · JavaScript · TypeScript · HTML/CSS · GitHub Actions · Cloudflare · Vercel · Linux · Docker
+## Working principles
 
-## Play style
-Free/open-source first. Complete builds over snippets. Verify before claiming.
+- Build complete solutions rather than disconnected snippets.
+- Prefer simple architecture and avoid unnecessary dependencies.
+- Verify behavior before claiming it works.
+- Prioritize security, maintainability, and performance.
+- Use free and open-source tools when they genuinely fit.
