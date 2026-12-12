@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="150" viewBox="0 0 1000 150" role="img" aria-label="Animated project pulse">
+<style>.bg{fill:#111827}.t{font-family:Inter,Arial,sans-serif;font-size:19px;font-weight:700;fill:#f8fafc}.s{font-family:monospace;font-size:14px;fill:#cbd5e1}.card{fill:#1f2937;stroke:#374151}.dot{animation:pulse 1.6s ease-in-out infinite alternate}.flow{stroke:#22c55e;stroke-width:3;fill:none;stroke-dasharray:8 8;animation:dash 1s linear infinite}@keyframes pulse{from{opacity:.35}to{opacity:1}}@keyframes dash{to{stroke-dashoffset:-16}}</style>
+<rect class="bg" width="1000" height="150" rx="20"/><path class="flow" d="M170 75H320M490 75H640M810 75H900"/>
+<g><rect class="card" x="30" y="35" width="220" height="80" rx="16"/><circle class="dot" cx="58" cy="62" r="7" fill="#22c55e"/><text x="76" y="69" class="t">MySub</text><text x="52" y="96" class="s">updates every 6 hours</text></g>
+<g><rect class="card" x="350" y="35" width="220" height="80" rx="16"/><circle class="dot" cx="378" cy="62" r="7" fill="#38bdf8"/><text x="396" y="69" class="t">LED Sign</text><text x="372" y="96" class="s">offline-first PWA</text></g>
+<g><rect class="card" x="670" y="35" width="220" height="80" rx="16"/><circle class="dot" cx="698" cy="62" r="7" fill="#f59e0b"/><text x="716" y="69" class="t">Canva Linux</text><text x="692" y="96" class="s">desktop experiment</text></g>
+</svg>

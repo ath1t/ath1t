@@ -1,3 +1,5 @@
+![Thio animated developer header](assets/animated-header.svg)
+
 # Thio
 
 Software developer building practical web tools, installable PWAs, automation systems, and digital products.
@@ -23,9 +25,13 @@ Based in Myanmar. Focused on complete, maintainable implementations, free and op
 | **Canva Linux App** | Platform curiosity: taking a familiar web workflow and exploring a Linux desktop experience. |
 | **Experiments** | Fast product exploration across games, typing, layouts, personality tests, and small interactive tools. |
 
+![Animated divider](assets/animated-divider.svg)
+
 ## Core stack
 
 Python · JavaScript · TypeScript · HTML · CSS · GitHub Actions · Cloudflare · Vercel · Linux · Docker
+
+![Animated skill bars](assets/skill-bars.svg)
 
 ## Featured projects
 
@@ -44,6 +50,8 @@ Linux-focused desktop application experiment for Canva workflows.
 
 [Repository](https://github.com/ath1t/canva-linux-app)
 
+![Animated project pulse](assets/project-pulse.svg)
+
 ## Additional work
 
 - [MBTI tester](https://github.com/ath1t/my-mbti-test)
@@ -60,6 +68,8 @@ Linux-focused desktop application experiment for Canva workflows.
 - Networking, DNS, and connectivity tools
 - Video production and content creation
 - Retro digital interfaces and product design
+
+![Animated divider](assets/animated-divider.svg)
 
 ## GitHub activity
 
