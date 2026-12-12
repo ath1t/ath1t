@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="210" viewBox="0 0 1000 210" role="img" aria-label="Animated skill bars">
+<style>.bg{fill:#0f172a}.t{font-family:Inter,Arial,sans-serif;font-size:22px;font-weight:700;fill:#f8fafc}.s{font-family:monospace;font-size:15px;fill:#cbd5e1}.track{fill:#1e293b}.a{fill:#8b5cf6;animation:a 3s ease-in-out infinite alternate}.b{fill:#22c55e;animation:b 3.6s ease-in-out infinite alternate}.c{fill:#38bdf8;animation:c 3.3s ease-in-out infinite alternate}.d{fill:#f59e0b;animation:d 3.9s ease-in-out infinite alternate}@keyframes a{from{width:180px}to{width:650px}}@keyframes b{from{width:150px}to{width:590px}}@keyframes c{from{width:210px}to{width:690px}}@keyframes d{from{width:130px}to{width:540px}}</style>
+<rect class="bg" width="1000" height="210" rx="20"/><text x="36" y="40" class="t">Core capabilities</text>
+<text x="36" y="78" class="s">Automation / GitHub Actions</text><rect class="track" x="330" y="62" width="700" height="16" rx="8"/><rect class="a" x="330" y="62" height="16" rx="8"/>
+<text x="36" y="112" class="s">PWAs / Web Apps</text><rect class="track" x="330" y="96" width="700" height="16" rx="8"/><rect class="b" x="330" y="96" height="16" rx="8"/>
+<text x="36" y="146" class="s">JavaScript / TypeScript</text><rect class="track" x="330" y="130" width="700" height="16" rx="8"/><rect class="c" x="330" y="130" height="16" rx="8"/>
+<text x="36" y="180" class="s">Linux / Networking</text><rect class="track" x="330" y="164" width="700" height="16" rx="8"/><rect class="d" x="330" y="164" height="16" rx="8"/>
+</svg>
