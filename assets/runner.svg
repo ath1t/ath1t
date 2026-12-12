@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="180" viewBox="0 0 900 180" role="img" aria-label="Animated 8-bit runner collecting project coins">
+<style>
+.bg{fill:#120826}.grid{stroke:#3b1d6e;stroke-width:1}.ground{fill:#22c55e}.block{fill:#7c3aed}.coin{fill:#facc15}.text{font-family:monospace;font-size:18px;fill:#f5f3ff}.small{font-size:13px;fill:#c4b5fd}
+.runner{animation:run 6s linear infinite}.bob{animation:bob .35s steps(2) infinite alternate}.legA{animation:leg .35s steps(2) infinite alternate;transform-origin:32px 92px}.legB{animation:leg .35s steps(2) infinite alternate-reverse;transform-origin:48px 92px}.coinFloat{animation:float 1.2s ease-in-out infinite alternate}.blink{animation:blink 1s steps(2) infinite}.bar{animation:fillbar 3s ease-in-out infinite alternate}
+@keyframes run{from{transform:translateX(-90px)}to{transform:translateX(920px)}}
+@keyframes bob{from{transform:translateY(0)}to{transform:translateY(-5px)}}
+@keyframes leg{from{transform:rotate(-18deg)}to{transform:rotate(18deg)}}
+@keyframes float{from{transform:translateY(0)}to{transform:translateY(-10px)}}
+@keyframes blink{50%{opacity:.15}}
+@keyframes fillbar{from{width:40px}to{width:210px}}
+</style>
+<rect class="bg" width="900" height="180" rx="18"/>
+<g class="grid"><path d="M0 45H900M0 90H900M0 135H900M90 0V180M180 0V180M270 0V180M360 0V180M450 0V180M540 0V180M630 0V180M720 0V180M810 0V180"/></g>
+<text x="28" y="34" class="text">ATH1T.EXE — PLAYER 1</text><text x="700" y="34" class="text blink">PRESS START</text>
+<g class="coinFloat"><circle class="coin" cx="250" cy="72" r="13"/><text x="244" y="78" class="small" fill="#713f12">M</text></g>
+<g class="coinFloat" style="animation-delay:.3s"><circle class="coin" cx="470" cy="62" r="13"/><text x="464" y="68" class="small">L</text></g>
+<g class="coinFloat" style="animation-delay:.6s"><circle class="coin" cx="690" cy="72" r="13"/><text x="684" y="78" class="small">C</text></g>
+<rect x="205" y="112" width="90" height="18" class="block"/><rect x="425" y="102" width="90" height="18" class="block"/><rect x="645" y="112" width="90" height="18" class="block"/>
+<rect x="28" y="150" width="240" height="10" fill="#2e1065"/><rect class="bar" x="28" y="150" height="10" fill="#a855f7"/><text x="28" y="142" class="small">XP: AUTOMATION · PWA · LINUX</text>
+<g class="runner"><g class="bob">
+<rect x="28" y="52" width="28" height="28" fill="#fbbf24"/><rect x="34" y="62" width="6" height="6" fill="#111827"/><rect x="48" y="62" width="6" height="6" fill="#111827"/>
+<rect x="24" y="80" width="36" height="30" fill="#ef4444"/><rect x="8" y="84" width="16" height="10" fill="#fbbf24"/><rect x="60" y="84" width="16" height="10" fill="#fbbf24"/>
+<g class="legA"><rect x="28" y="110" width="12" height="28" fill="#2563eb"/><rect x="24" y="136" width="20" height="8" fill="#111827"/></g>
+<g class="legB"><rect x="46" y="110" width="12" height="28" fill="#1d4ed8"/><rect x="44" y="136" width="20" height="8" fill="#111827"/></g>
+</g></g>
+<rect class="ground" y="158" width="900" height="22"/>
+</svg>

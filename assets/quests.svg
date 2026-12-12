@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="150" viewBox="0 0 900 150" role="img" aria-label="Animated quest progress bars">
+<style>.bg{fill:#0f172a}.t{font-family:monospace;font-size:16px;fill:#e2e8f0}.s{font-family:monospace;font-size:13px;fill:#94a3b8}.track{fill:#1e293b}.a{fill:#a855f7;animation:a 2.8s ease-in-out infinite alternate}.b{fill:#22c55e;animation:b 3.4s ease-in-out infinite alternate}.c{fill:#38bdf8;animation:c 3s ease-in-out infinite alternate}@keyframes a{from{width:120px}to{width:560px}}@keyframes b{from{width:90px}to{width:500px}}@keyframes c{from{width:150px}to{width:610px}}</style>
+<rect class="bg" width="900" height="150" rx="16"/><text x="28" y="32" class="t">QUEST PROGRESS</text>
+<text x="28" y="62" class="s">MySub automation</text><rect class="track" x="220" y="48" width="620" height="14" rx="7"/><rect class="a" x="220" y="48" height="14" rx="7"/>
+<text x="28" y="94" class="s">LED Sign Board PWA</text><rect class="track" x="220" y="80" width="620" height="14" rx="7"/><rect class="b" x="220" y="80" height="14" rx="7"/>
+<text x="28" y="126" class="s">Canva Linux App</text><rect class="track" x="220" y="112" width="620" height="14" rx="7"/><rect class="c" x="220" y="112" height="14" rx="7"/>
+</svg>
