@@ -4,6 +4,25 @@ Software developer building practical web tools, installable PWAs, automation sy
 
 Based in Myanmar. Focused on complete, maintainable implementations, free and open-source software where possible, and honest, verified claims about what a product can do.
 
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&duration=2600&pause=900&color=6D28D9&center=true&vCenter=true&width=760&lines=Automation+that+runs+every+six+hours;Offline-first+PWAs+for+real+devices;Linux%2C+networking%2C+and+developer+tools;Complete+builds.+Verified+claims." alt="Animated professional highlights" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Automation-GitHub%20Actions-6d28d9?style=for-the-badge" alt="GitHub Actions automation" />
+  <img src="https://img.shields.io/badge/PWA-Offline--First-16a34a?style=for-the-badge" alt="Offline-first PWA" />
+  <img src="https://img.shields.io/badge/Platforms-Web%20%7C%20Linux%20%7C%20iOS-334155?style=for-the-badge" alt="Web Linux iOS platforms" />
+</p>
+
+## Highlights
+
+| Build | What it proves |
+| --- | --- |
+| **MySub** | End-to-end automation: source aggregation, GeoIP filtering, deduplication, DNS/TCP health checks, latency ranking, country outputs, and six-hour scheduled updates. |
+| **LED Sign Board** | Offline-first PWA thinking: responsive layout, Myanmar/English support, and local persistence. |
+| **Canva Linux App** | Platform curiosity: taking a familiar web workflow and exploring a Linux desktop experience. |
+| **Experiments** | Fast product exploration across games, typing, layouts, personality tests, and small interactive tools. |
+
 ## Core stack
 
 Python · JavaScript · TypeScript · HTML · CSS · GitHub Actions · Cloudflare · Vercel · Linux · Docker
