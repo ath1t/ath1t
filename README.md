@@ -17,6 +17,10 @@ Based in Myanmar. Focused on complete, maintainable implementations, free and op
   <img src="https://img.shields.io/badge/Platforms-Web%20%7C%20Linux%20%7C%20iOS-334155?style=for-the-badge" alt="Web Linux iOS platforms" />
 </p>
 
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=ath1t&label=Profile%20views&color=6d28d9&style=for-the-badge" alt="Profile views" />
+</p>
+
 ## Highlights
 
 | Build | What it proves |
