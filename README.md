@@ -11,7 +11,7 @@ Based in Myanmar. Focused on complete, maintainable implementations, free and op
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Latest-Glassy%20v1.5.0-0a84ff?style=for-the-badge" alt="Glassy v1.5.0" />
+  <img src="https://img.shields.io/badge/Latest-Glassy-0a84ff-0a84ff?style=for-the-badge" alt="Glassy" />
   <img src="https://img.shields.io/badge/Automation-GitHub%20Actions-6d28d9?style=for-the-badge" alt="GitHub Actions automation" />
   <img src="https://img.shields.io/badge/PWA-Offline--First-16a34a?style=for-the-badge" alt="Offline-first PWA" />
   <img src="https://img.shields.io/badge/Platforms-Web%20%7C%20Linux%20%7C%20iOS-334155?style=for-the-badge" alt="Web Linux iOS platforms" />
@@ -21,7 +21,7 @@ Based in Myanmar. Focused on complete, maintainable implementations, free and op
 
 | Build | What it proves |
 | --- | --- |
-| **Glassy** | Design-system engineering: an iOS 27 Liquid Glass theme for Ubuntu/GNOME — 32 generated variants, glass-level slider, auto-installed extensions, one-line installer, tagged release. |
+| **Glassy** | Liquid Glass for GNOME Shell: real refractive shader glass behind top bar, menus, Quick Settings, notifications, OSD and dock, with a one-line installer. |
 | **8-Bit Monster Hunter** | Game development in the browser: realistic third-person Three.js hunts, village hub, wirebug movement, companions, crafting and saves — no engine, no dependencies beyond Three.js. |
 | **MySub** | End-to-end automation: source aggregation, GeoIP filtering, deduplication, DNS/TCP health checks, latency ranking, country outputs, and six-hour scheduled updates. |
 | **Canva Linux App** | Desktop platform work: native file associations, system tray, offline queue, signed auto-updates, Flatpak/Snap packaging. |
@@ -38,14 +38,14 @@ Python · JavaScript · TypeScript · HTML · CSS · Three.js · Rust · GitHub 
 
 ## Featured projects
 
-### Glassy — iOS 27 Liquid Glass for Ubuntu
-A Liquid Glass theme for Ubuntu/GNOME: floating translucent capsules, specular edges, iOS system colours and grouped backgrounds. Dark/light × four accents × Clear/Regular/Tinted/Solid glass levels mirroring the iOS 27 slider (32 variants, generated from shared design tokens), matching wallpapers, Papirus/Yaru icon pairing, and an installer that auto-installs User Themes + Blur My Shell for real frosted blur. Fully reversible, 19/19 automated tests.
+### Glassy — Liquid Glass for GNOME Shell
+Real refractive Liquid Glass via shaders: glass behind the top bar, menus growing out of their button, Quick Settings, notifications, OSD and dock, with adaptive text colouring. Thio's build of ryohsuke1231/liquid-glass (MIT) with a one-line installer. The original Glassy theme lives on as [Glassy-theme](https://github.com/ath1t/Glassy-theme).
 
 ```bash
 curl -fsSL https://raw.githubusercontent.com/ath1t/Glassy/main/get.sh | bash
 ```
 
-[Repository](https://github.com/ath1t/Glassy) · [Latest release](https://github.com/ath1t/Glassy/releases/tag/v1.5.0)
+[Repository](https://github.com/ath1t/Glassy) · [Glassy-theme archive](https://github.com/ath1t/Glassy-theme)
 
 ### 8-Bit Monster Hunter
 A realistic third-person 3D monster hunter game in the browser (Three.js): village hub with quest board, canteen and smithy, eight hunts ending in an elder-dragon boss, wirebug silkbind movement, rideable dog and companion cat, spiribird buffs, part breaks, capture, carve loot, weapon/armor upgrades, meals, and persistent saves. Mobile-first controls with floating joystick and skill arc, forced landscape, idle-fading HUD.
