@@ -98,6 +98,10 @@ Responsive, offline-capable LED text signboard PWA with Myanmar/English support 
 ## GitHub activity
 
 <p align="center">
+  <img src="assets/ai-logos-rolling.svg" alt="Muse, Gemini, Claude and ChatGPT logos rolling across the contribution graph" width="100%" />
+</p>
+
+<p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=ath1t&show_icons=true&theme=default&hide_border=true&title_color=6d28d9&icon_color=16a34a&text_color=334155" alt="GitHub statistics" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ath1t&layout=compact&theme=default&hide_border=true&title_color=6d28d9&text_color=334155" alt="Most used languages" />
 </p>
