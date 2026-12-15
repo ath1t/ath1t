@@ -11,7 +11,7 @@ Based in Myanmar. Focused on complete, maintainable implementations, free and op
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Latest-Glassy%20v2.1.0-0a84ff-0a84ff?style=for-the-badge" alt="Glassy v2.1.0" />
+  <img src="https://img.shields.io/badge/Latest-Glassy%20v2.1.0-0a84ff?style=for-the-badge" alt="Glassy v2.1.0" />
   <img src="https://img.shields.io/badge/Automation-GitHub%20Actions-6d28d9?style=for-the-badge" alt="GitHub Actions automation" />
   <img src="https://img.shields.io/badge/PWA-Offline--First-16a34a?style=for-the-badge" alt="Offline-first PWA" />
   <img src="https://img.shields.io/badge/Platforms-Web%20%7C%20Linux%20%7C%20iOS-334155?style=for-the-badge" alt="Web Linux iOS platforms" />
@@ -24,7 +24,7 @@ Based in Myanmar. Focused on complete, maintainable implementations, free and op
 | **Glassy** | Liquid Glass for GNOME Shell: real refractive shader glass behind top bar, menus, Quick Settings, notifications, OSD and dock, with a one-line installer. |
 | **8-Bit Monster Hunter** | Game development in the browser: realistic third-person Three.js hunts, village hub, wirebug movement, companions, crafting and saves — no engine, no dependencies beyond Three.js. |
 | **MySub** | End-to-end automation: source aggregation, GeoIP filtering, deduplication, DNS/TCP health checks, latency ranking, country outputs, and six-hour scheduled updates. |
-| **Canva Linux App** | Desktop platform work: native file associations, system tray, offline queue, signed auto-updates, Flatpak/Snap packaging. |
+| **Canva Linux App** | Desktop platform work: native file associations, system tray, offline queue with export/import, signed auto-updates, Flatpak/Snap packaging. |
 | **WorldSign** | Open-source social impact: a community-reviewed sign-language dictionary with Myanmar Sign Language priority and strict data-rights rules. |
 | **LED Sign Board** | Offline-first PWA thinking: responsive layout, Myanmar/English support, and local persistence. |
 
@@ -39,7 +39,7 @@ Python · JavaScript · TypeScript · HTML · CSS · Three.js · Rust · GitHub 
 ## Featured projects
 
 ### Glassy — Liquid Glass for GNOME Shell
-Real refractive Liquid Glass via shaders: glass behind the top bar, menus growing out of their button, Quick Settings, notifications, OSD and dock, with adaptive text colouring. Thio's build of ryohsuke1231/liquid-glass (MIT) with a one-line installer. The original Glassy theme lives on as [Glassy-theme](https://github.com/ath1t/Glassy-theme).
+Real refractive Liquid Glass via shaders: glass behind the top bar, detached dropdown menus, Golden Gate-style Quick Settings tiles, notifications, OSD and dock, with adaptive contrast, macOS traffic-light window controls, and a curated macOS preset applied on install. Thio's build of ryohsuke1231/liquid-glass (MIT) with a one-line installer. The original Glassy theme lives on as [Glassy-theme](https://github.com/ath1t/Glassy-theme).
 
 ```bash
 curl -fsSL https://raw.githubusercontent.com/ath1t/Glassy/main/get.sh | bash
@@ -58,25 +58,25 @@ Automated public subscription aggregator with country-specific outputs, GeoIP fi
 [Repository](https://github.com/ath1t/mysub) · [Live dashboard](https://ath1t-mysub.vercel.app)
 
 ### Canva Linux App
-Canva as a Linux desktop app: native file associations, system tray with global shortcut, offline editing queue with background sync, signed auto-updates, and Flatpak/Snap packaging. Real design editing still uses Canva online; OAuth integration is scaffolded for Canva Connect credentials.
+Canva as a Linux desktop app: native file associations, system tray with global shortcut, offline queue with export/import, signed auto-updates, and Flatpak/Snap packaging. Real design editing still uses Canva online; OAuth integration is in progress and a live Canva login is not yet proven.
 
 [Repository](https://github.com/ath1t/canva-linux-app)
 
 ### WorldSign
-Open-source, community-reviewed sign-language dictionary and learning site with Myanmar Sign Language priority, English/Burmese UI, search and filters, contribution export, and strict consent/data-rights rules for sign data. Static build for Vercel with JSON validation.
+Open-source, community-reviewed sign-language dictionary and learning site with Myanmar Sign Language priority, English/Burmese UI, search and filters, contribution export, and strict consent/data-rights rules for sign data, with approved entries collected through community review. Static build for Vercel with JSON validation.
 
 [Repository](https://github.com/ath1t/WorldSign)
 
 ### LED Sign Board
 Responsive, offline-capable LED text signboard PWA with Myanmar/English support and local storage.
 
-[Repository](https://github.com/ath1t/led-signboard)
+[Repository](https://github.com/ath1t/led-signboard) · [Live demo](https://ath1t.github.io/led-signboard/)
 
 ![Animated project pulse](assets/project-pulse.svg)
 
 ## Additional work
 
-- [MBTI tester](https://github.com/ath1t/my-mbti-test) — personality test web app
+- [MBTI tester](https://github.com/ath1t/my-mbti-test) — Burmese MBTI personality test web app
 - [Flirt Fast](https://github.com/ath1t/flirt_fast) — typing tutor mini game
 - [Loves Me Not](https://github.com/ath1t/Loves_me_not) — mini game experiment
 - [Layout Spark](https://github.com/ath1t/layout-spark) — random layout generator
@@ -110,9 +110,6 @@ Responsive, offline-capable LED text signboard PWA with Myanmar/English support 
   <img src="https://streak-stats.demolab.com?user=ath1t&theme=default&hide_border=true&ring=6d28d9&fire=f59e0b&currStreakLabel=6d28d9" alt="Contribution streak" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ath1t&theme=minimal&hide_border=true&color=334155&line=6d28d9&point=16a34a&area=true&area_color=ddd6fe" alt="GitHub activity graph" />
-</p>
 
 ## Working principles
 
