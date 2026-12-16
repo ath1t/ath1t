@@ -22,7 +22,7 @@ Based in Myanmar. Focused on complete, maintainable implementations, free and op
 | Build | What it proves |
 | --- | --- |
 | **Glassy** | Liquid Glass for GNOME Shell: real refractive shader glass behind top bar, menus, Quick Settings, notifications, OSD and dock, with a one-line installer. |
-| **MHW** | Game development in the browser: realistic third-person Three.js hunts, village hub, wirebug movement, companions, crafting and saves — no engine, no dependencies beyond Three.js. |
+| **MHW** | Game development in the browser: original third-person Three.js hunts from Shadebloom Hamlet across the Verdant Rift, with Threadling movement, Soot, rideable Bramble, the Ember Forge, and browser saves. |
 | **MySub** | End-to-end automation: source aggregation, GeoIP filtering, deduplication, DNS/TCP health checks, latency ranking, country outputs, and six-hour scheduled updates. |
 | **Canva Linux App** | Desktop platform work: native file associations, system tray, offline queue with export/import, signed auto-updates, Flatpak/Snap packaging. |
 | **WorldSign** | Open-source social impact: an open sign-language dictionary built for community review with Myanmar Sign Language priority and strict data-rights rules. |
@@ -47,8 +47,8 @@ curl -fsSL https://raw.githubusercontent.com/ath1t/Glassy/main/get.sh | bash
 
 [Repository](https://github.com/ath1t/Glassy) · [Latest release v2.1.0](https://github.com/ath1t/Glassy/releases/tag/v2.1.0) · [Glassy-theme](https://github.com/ath1t/Glassy-theme)
 
-### MHW — 3D monster hunter
-A realistic third-person 3D monster hunter game in the browser (Three.js): village hub with quest board, canteen and smithy, eight hunts ending in an elder-dragon boss, wirebug silkbind movement, rideable dog and companion cat, spiribird buffs, part breaks, capture, carve loot, weapon/armor upgrades, meals, and persistent saves. Mobile-first controls with floating joystick and skill arc, forced landscape, idle-fading HUD.
+### MHW — Hunters of Shadebloom
+An original third-person hunting game in the browser (Three.js): Shadebloom Hamlet, a hidden village on the edge of the Verdant Rift, with Quest Scrolls, the Steam Kitchen, and the Ember Forge. Four hunts cross one open valley with a silk-spinning Threadling, Soot the cat, and Bramble the hound to ride. Break the head or the tail, slay and carve or capture a sleeper in its nest, and store gear, meals, and cleared scrolls in the browser. Landscape on a phone, with a virtual stick.
 
 [Repository](https://github.com/ath1t/MHW) · [Play it live](https://mhw.ath1t.workers.dev/)
 
