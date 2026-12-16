@@ -7,7 +7,7 @@ Software developer building practical web tools, installable PWAs, Linux desktop
 Based in Myanmar. Focused on complete, maintainable implementations, free and open-source software where possible, and honest, verified claims about what a product can do.
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&duration=2600&pause=900&color=6D28D9&center=true&vCenter=true&width=820&lines=iOS+27+Liquid+Glass%2C+rebuilt+for+Ubuntu;Automation+that+runs+every+six+hours;A+3D+monster+hunter+in+the+browser;Offline-first+PWAs+for+real+devices;Complete+builds.+Verified+claims." alt="Animated professional highlights" />
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&duration=2600&pause=900&color=6D28D9&center=true&vCenter=true&width=820&lines=Liquid+Glass+for+GNOME+Shell;Automation+that+runs+every+six+hours;A+3D+monster+hunter+in+the+browser;Offline-first+PWAs+for+real+devices;Complete+builds.+Verified+claims." alt="Animated professional highlights" />
 </p>
 
 <p align="center">
@@ -25,7 +25,7 @@ Based in Myanmar. Focused on complete, maintainable implementations, free and op
 | **8-Bit Monster Hunter** | Game development in the browser: realistic third-person Three.js hunts, village hub, wirebug movement, companions, crafting and saves — no engine, no dependencies beyond Three.js. |
 | **MySub** | End-to-end automation: source aggregation, GeoIP filtering, deduplication, DNS/TCP health checks, latency ranking, country outputs, and six-hour scheduled updates. |
 | **Canva Linux App** | Desktop platform work: native file associations, system tray, offline queue with export/import, signed auto-updates, Flatpak/Snap packaging. |
-| **WorldSign** | Open-source social impact: a community-reviewed sign-language dictionary with Myanmar Sign Language priority and strict data-rights rules. |
+| **WorldSign** | Open-source social impact: an open sign-language dictionary built for community review with Myanmar Sign Language priority and strict data-rights rules. |
 | **LED Sign Board** | Offline-first PWA thinking: responsive layout, Myanmar/English support, and local persistence. |
 
 ![Animated divider](assets/animated-divider.svg)
@@ -39,13 +39,13 @@ Python · JavaScript · TypeScript · HTML · CSS · Three.js · Rust · GitHub 
 ## Featured projects
 
 ### Glassy — Liquid Glass for GNOME Shell
-Real refractive Liquid Glass via shaders: glass behind the top bar, detached dropdown menus, Golden Gate-style Quick Settings tiles, notifications, OSD and dock, with adaptive contrast, macOS traffic-light window controls, and a curated macOS preset applied on install. Thio's build of ryohsuke1231/liquid-glass (MIT) with a one-line installer. The original Glassy theme lives on as [Glassy-theme](https://github.com/ath1t/Glassy-theme).
+Real refractive Liquid Glass via shaders: glass behind the top bar, detached dropdown menus, Golden Gate-style Quick Settings tiles, notifications, OSD and dock, with adaptive contrast, macOS traffic-light window controls, and a curated macOS preset applied on install. Thio's build of ryohsuke1231/liquid-glass (MIT) with a one-line installer. The earlier Glassy theme is kept in [Glassy-theme](https://github.com/ath1t/Glassy-theme).
 
 ```bash
 curl -fsSL https://raw.githubusercontent.com/ath1t/Glassy/main/get.sh | bash
 ```
 
-[Repository](https://github.com/ath1t/Glassy) · [Latest release v2.1.0](https://github.com/ath1t/Glassy/releases/tag/v2.1.0) · [Glassy-theme archive](https://github.com/ath1t/Glassy-theme)
+[Repository](https://github.com/ath1t/Glassy) · [Latest release v2.1.0](https://github.com/ath1t/Glassy/releases/tag/v2.1.0) · [Glassy-theme](https://github.com/ath1t/Glassy-theme)
 
 ### 8-Bit Monster Hunter
 A realistic third-person 3D monster hunter game in the browser (Three.js): village hub with quest board, canteen and smithy, eight hunts ending in an elder-dragon boss, wirebug silkbind movement, rideable dog and companion cat, spiribird buffs, part breaks, capture, carve loot, weapon/armor upgrades, meals, and persistent saves. Mobile-first controls with floating joystick and skill arc, forced landscape, idle-fading HUD.
@@ -55,7 +55,7 @@ A realistic third-person 3D monster hunter game in the browser (Three.js): villa
 ### MySub
 Automated public subscription aggregator with country-specific outputs, GeoIP filtering, deduplication, DNS/TCP health checks, latency ranking, top-100 output, and Base64/plain-text public endpoints. Updates every six hours through GitHub Actions, with a live web dashboard.
 
-[Repository](https://github.com/ath1t/mysub) · [Live dashboard](https://ath1t-mysub.vercel.app)
+[Repository](https://github.com/ath1t/mysub) · [Live dashboard](https://mysub.ath1t.workers.dev/)
 
 ### Canva Linux App
 Canva as a Linux desktop app: native file associations, system tray with global shortcut, offline queue with export/import, signed auto-updates, and Flatpak/Snap packaging. Real design editing still uses Canva online; OAuth integration is in progress and a live Canva login is not yet proven.
@@ -63,9 +63,9 @@ Canva as a Linux desktop app: native file associations, system tray with global 
 [Repository](https://github.com/ath1t/canva-linux-app)
 
 ### WorldSign
-Open-source, community-reviewed sign-language dictionary and learning site with Myanmar Sign Language priority, English/Burmese UI, search and filters, contribution export, and strict consent/data-rights rules for sign data, with approved entries collected through community review. Static build for Vercel with JSON validation.
+Open-source sign-language dictionary and learning site with Myanmar Sign Language priority, English/Burmese UI, search and filters, contribution export, and strict consent/data-rights rules for sign data, with entries open to community review. Static build for Vercel with JSON validation.
 
-[Repository](https://github.com/ath1t/WorldSign)
+[Repository](https://github.com/ath1t/WorldSign) · [Live site](https://worldsign-theta.vercel.app)
 
 ### LED Sign Board
 Responsive, offline-capable LED text signboard PWA with Myanmar/English support and local storage.
