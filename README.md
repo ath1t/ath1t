@@ -7,11 +7,11 @@ Software developer building practical web tools, installable PWAs, Linux desktop
 Based in Myanmar. Focused on complete, maintainable implementations, free and open-source software where possible, and honest, verified claims about what a product can do.
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&duration=2600&pause=900&color=6D28D9&center=true&vCenter=true&width=820&lines=Liquid+Glass+for+GNOME+Shell;Automation+that+runs+every+six+hours;A+3D+monster+hunter+in+the+browser;Offline-first+PWAs+for+real+devices;Complete+builds.+Verified+claims." alt="Animated professional highlights" />
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&duration=2600&pause=900&color=6D28D9&center=true&vCenter=true&width=820&lines=Liquid+Glass+for+GNOME+Shell;Automation+on+GitHub+Actions;A+3D+monster+hunter+in+the+browser;Offline-first+PWAs+for+real+devices;Complete+builds.+Verified+claims." alt="Animated professional highlights" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Latest-Glassy%20v2.1.0-0a84ff?style=for-the-badge" alt="Glassy v2.1.0" />
+  <img src="https://img.shields.io/badge/Latest-Glassy%20v2.2.0-0a84ff?style=for-the-badge" alt="Glassy v2.2.0" />
   <img src="https://img.shields.io/badge/Automation-GitHub%20Actions-6d28d9?style=for-the-badge" alt="GitHub Actions automation" />
   <img src="https://img.shields.io/badge/PWA-Offline--First-16a34a?style=for-the-badge" alt="Offline-first PWA" />
   <img src="https://img.shields.io/badge/Platforms-Web%20%7C%20Linux%20%7C%20iOS-334155?style=for-the-badge" alt="Web Linux iOS platforms" />
@@ -23,7 +23,7 @@ Based in Myanmar. Focused on complete, maintainable implementations, free and op
 | --- | --- |
 | **Glassy** | Liquid Glass for GNOME Shell: real refractive shader glass behind top bar, menus, Quick Settings, notifications, OSD and dock, with a one-line installer. |
 | **MHW** | Game development in the browser: original third-person Three.js hunts from Shadebloom Hamlet across the Verdant Rift, with Threadling movement, Soot, rideable Bramble, the Ember Forge, and browser saves. |
-| **MySub** | End-to-end automation: source aggregation, GeoIP filtering, deduplication, DNS/TCP health checks, latency ranking, country outputs, and six-hour scheduled updates. |
+| **MySub** | End-to-end automation: source aggregation, GeoIP filtering, deduplication, DNS/TCP health checks, latency ranking, country outputs, and scheduled updates. |
 | **Canva Linux App** | Desktop platform work: native file associations, system tray, offline queue with export/import, signed auto-updates, Flatpak/Snap packaging. |
 | **WorldSign** | Open-source social impact: an open sign-language dictionary built for community review with Myanmar Sign Language priority and strict data-rights rules. |
 | **LED Sign Board** | Offline-first PWA thinking: responsive layout, Myanmar/English support, and local persistence. |
@@ -45,7 +45,7 @@ Real refractive Liquid Glass via shaders: glass behind the top bar, detached dro
 curl -fsSL https://raw.githubusercontent.com/ath1t/Glassy/main/get.sh | bash
 ```
 
-[Repository](https://github.com/ath1t/Glassy) · [Latest release v2.1.0](https://github.com/ath1t/Glassy/releases/tag/v2.1.0) · [Glassy-theme](https://github.com/ath1t/Glassy-theme)
+[Repository](https://github.com/ath1t/Glassy) · [Latest release v2.2.0](https://github.com/ath1t/Glassy/releases/tag/v2.2.0) · [Glassy-theme](https://github.com/ath1t/Glassy-theme)
 
 ### MHW — Hunters of Shadebloom
 An original third-person hunting game in the browser (Three.js): Shadebloom Hamlet, a hidden village on the edge of the Verdant Rift, with Quest Scrolls, the Steam Kitchen, and the Ember Forge. Four hunts cross one open valley with a silk-spinning Threadling, Soot the cat, and Bramble the hound to ride. Break the head or the tail, slay and carve or capture a sleeper in its nest, and store gear, meals, and cleared scrolls in the browser. Landscape on a phone, with a virtual stick.
@@ -53,7 +53,7 @@ An original third-person hunting game in the browser (Three.js): Shadebloom Haml
 [Repository](https://github.com/ath1t/MHW) · [Play it live](https://mhw.ath1t.workers.dev/)
 
 ### MySub
-Automated public subscription aggregator with country-specific outputs, GeoIP filtering, deduplication, DNS/TCP health checks, latency ranking, top-100 output, and Base64/plain-text public endpoints. Updates every six hours through GitHub Actions, with a live web dashboard.
+Automated public subscription aggregator with country-specific outputs, GeoIP filtering, deduplication, DNS/TCP health checks, latency ranking, top-100 output, and Base64/plain-text public endpoints. Runs on a GitHub Actions schedule, with a live web dashboard.
 
 [Repository](https://github.com/ath1t/mysub) · [Live dashboard](https://mysub.ath1t.workers.dev/)
 
@@ -63,7 +63,7 @@ Canva as a Linux desktop app: native file associations, system tray with global 
 [Repository](https://github.com/ath1t/canva-linux-app)
 
 ### WorldSign
-Open-source sign-language dictionary and learning site with Myanmar Sign Language priority, English/Burmese UI, search and filters, contribution export, and strict consent/data-rights rules for sign data, with a catalog of 55,284 entries pending community review. Static build for Vercel with JSON validation.
+Open-source sign-language dictionary and learning site with Myanmar Sign Language priority, English/Burmese UI, search and filters, contribution export, and strict consent/data-rights rules for sign data. Static build for Vercel with JSON validation.
 
 [Repository](https://github.com/ath1t/WorldSign) · [Live site](https://worldsign-theta.vercel.app)
 
