@@ -7,7 +7,7 @@ Software developer building practical web tools, installable PWAs, Linux desktop
 Based in Myanmar. Focused on complete, maintainable implementations, free and open-source software where possible, and honest, verified claims about what a product can do.
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&duration=2600&pause=900&color=6D28D9&center=true&vCenter=true&width=820&lines=iOS+27+Liquid+Glass%2C+rebuilt+for+Ubuntu;Automation+that+runs+every+six+hours;A+3D+monster+hunter+in+the+browser;Offline-first+PWAs+for+real+devices;Complete+builds.+Verified+claims." alt="Animated professional highlights" />
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&duration=2600&pause=900&color=6D28D9&center=true&vCenter=true&width=820&lines=Liquid+Glass+for+GNOME+Shell;Automation+that+runs+every+six+hours;A+3D+monster+hunter+in+the+browser;Offline-first+PWAs+for+real+devices;Complete+builds.+Verified+claims." alt="Animated professional highlights" />
 </p>
 
 <p align="center">
@@ -25,7 +25,7 @@ Based in Myanmar. Focused on complete, maintainable implementations, free and op
 | **8-Bit Monster Hunter** | Game development in the browser: realistic third-person Three.js hunts, village hub, wirebug movement, companions, crafting and saves — no engine, no dependencies beyond Three.js. |
 | **MySub** | End-to-end automation: source aggregation, GeoIP filtering, deduplication, DNS/TCP health checks, latency ranking, country outputs, and six-hour scheduled updates. |
 | **Canva Linux App** | Desktop platform work: native file associations, system tray, offline queue with export/import, signed auto-updates, Flatpak/Snap packaging. |
-| **WorldSign** | Open-source social impact: a community-reviewed sign-language dictionary with Myanmar Sign Language priority and strict data-rights rules. |
+| **WorldSign** | Open-source social impact: an open sign-language dictionary built for community review with Myanmar Sign Language priority and strict data-rights rules. |
 | **LED Sign Board** | Offline-first PWA thinking: responsive layout, Myanmar/English support, and local persistence. |
 
 ![Animated divider](assets/animated-divider.svg)
@@ -63,7 +63,7 @@ Canva as a Linux desktop app: native file associations, system tray with global 
 [Repository](https://github.com/ath1t/canva-linux-app)
 
 ### WorldSign
-Open-source, community-reviewed sign-language dictionary and learning site with Myanmar Sign Language priority, English/Burmese UI, search and filters, contribution export, and strict consent/data-rights rules for sign data, with approved entries collected through community review. Static build for Vercel with JSON validation.
+Open-source sign-language dictionary and learning site with Myanmar Sign Language priority, English/Burmese UI, search and filters, contribution export, and strict consent/data-rights rules for sign data, with entries open to community review. Static build for Vercel with JSON validation.
 
 [Repository](https://github.com/ath1t/WorldSign) · [Live site](https://worldsign-theta.vercel.app)
 
