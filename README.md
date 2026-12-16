@@ -7,11 +7,11 @@ Software developer building practical web tools, installable PWAs, Linux desktop
 Based in Myanmar. Focused on complete, maintainable implementations, free and open-source software where possible, and honest, verified claims about what a product can do.
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&duration=2600&pause=900&color=6D28D9&center=true&vCenter=true&width=820&lines=iOS+27+Liquid+Glass%2C+rebuilt+for+Ubuntu;Automation+that+runs+every+six+hours;A+3D+monster+hunter+in+the+browser;Offline-first+PWAs+for+real+devices;Complete+builds.+Verified+claims." alt="Animated professional highlights" />
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&duration=2600&pause=900&color=6D28D9&center=true&vCenter=true&width=820&lines=iOS+27+Liquid+Glass%2C+rebuilt+for+Ubuntu;Automation+for+public+subscriptions;A+3D+monster+hunter+in+the+browser;Offline-first+PWAs+for+real+devices;Complete+builds.+Verified+claims." alt="Animated professional highlights" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Latest-Glassy%20v2.6.0-0a84ff?style=for-the-badge" alt="Glassy v2.6.0" />
+  <img src="https://img.shields.io/badge/Latest-Glassy%20v2.7.0-0a84ff?style=for-the-badge" alt="Glassy v2.7.0" />
   <img src="https://img.shields.io/badge/Automation-GitHub%20Actions-6d28d9?style=for-the-badge" alt="GitHub Actions automation" />
   <img src="https://img.shields.io/badge/PWA-Offline--First-16a34a?style=for-the-badge" alt="Offline-first PWA" />
   <img src="https://img.shields.io/badge/Platforms-Web%20%7C%20Linux%20%7C%20iOS-334155?style=for-the-badge" alt="Web Linux iOS platforms" />
@@ -45,7 +45,7 @@ Real refractive Liquid Glass via shaders: glass behind the top bar, menus growin
 curl -fsSL https://raw.githubusercontent.com/ath1t/Glassy/main/get.sh | bash
 ```
 
-[Repository](https://github.com/ath1t/Glassy) · [Latest release v2.6.0](https://github.com/ath1t/Glassy/releases/tag/v2.6.0) · [Glassy-theme archive](https://github.com/ath1t/Glassy-theme)
+[Repository](https://github.com/ath1t/Glassy) · [Latest release v2.7.0](https://github.com/ath1t/Glassy/releases/tag/v2.7.0) · [Glassy-theme archive](https://github.com/ath1t/Glassy-theme)
 
 ### MHW — Hunters of Shadebloom
 An original third-person hunting game in the browser (Three.js): Shadebloom Hamlet, a hidden village on the edge of the Verdant Rift, with Quest Scrolls, the Steam Kitchen, and the Ember Forge. Four hunts cross one open valley with a silk-spinning Threadling, Soot the cat, and Bramble the hound to ride. Break the head or the tail, slay and carve or capture a sleeper in its nest, and store gear, meals, and cleared scrolls in the browser. Landscape on a phone, with a virtual stick.
@@ -58,7 +58,7 @@ Automated public subscription aggregator with country-specific outputs, GeoIP fi
 [Repository](https://github.com/ath1t/mysub) · [Live dashboard](https://mysub.ath1t.workers.dev/)
 
 ### Canva Linux App
-Canva as a Linux desktop app: native file associations, system tray with global shortcut, offline editing queue with background sync, signed auto-updates, and Flatpak/Snap packaging. Real design editing still uses Canva online; OAuth integration is scaffolded for Canva Connect credentials.
+Canva as a Linux desktop app: native file associations, system tray with global shortcut, local offline queue (editing still online), signed auto-updates, and Flatpak/Snap packaging. Real design editing still uses Canva online; OAuth integration is scaffolded for Canva Connect credentials.
 
 [Repository](https://github.com/ath1t/canva-linux-app)
 
