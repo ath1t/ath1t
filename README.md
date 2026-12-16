@@ -11,7 +11,7 @@ Based in Myanmar. Focused on complete, maintainable implementations, free and op
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Latest-Glassy%20v2.7.0-0a84ff?style=for-the-badge" alt="Glassy v2.7.0" />
+  <a href="https://github.com/ath1t/Glassy/releases/latest"><img src="https://img.shields.io/github/v/release/ath1t/Glassy?style=for-the-badge&label=Latest%20Glassy&color=0a84ff&sort=semver" alt="Latest Glassy release" /></a>
   <img src="https://img.shields.io/badge/Automation-GitHub%20Actions-6d28d9?style=for-the-badge" alt="GitHub Actions automation" />
   <img src="https://img.shields.io/badge/PWA-Offline--First-16a34a?style=for-the-badge" alt="Offline-first PWA" />
   <img src="https://img.shields.io/badge/Platforms-Web%20%7C%20Linux%20%7C%20iOS-334155?style=for-the-badge" alt="Web Linux iOS platforms" />
@@ -45,7 +45,7 @@ Real refractive Liquid Glass via shaders: glass behind the top bar, menus growin
 curl -fsSL https://raw.githubusercontent.com/ath1t/Glassy/main/get.sh | bash
 ```
 
-[Repository](https://github.com/ath1t/Glassy) · [Latest release v2.7.0](https://github.com/ath1t/Glassy/releases/tag/v2.7.0) · [Glassy-theme archive](https://github.com/ath1t/Glassy-theme)
+[Repository](https://github.com/ath1t/Glassy) · [Latest release](https://github.com/ath1t/Glassy/releases/latest) · [Glassy-theme archive](https://github.com/ath1t/Glassy-theme)
 
 ### MHW — Hunters of Shadebloom
 An original third-person hunting game in the browser (Three.js): Shadebloom Hamlet, a hidden village on the edge of the Verdant Rift, with Quest Scrolls, the Steam Kitchen, and the Ember Forge. Four hunts cross one open valley with a silk-spinning Threadling, Soot the cat, and Bramble the hound to ride. Break the head or the tail, slay and carve or capture a sleeper in its nest, and store gear, meals, and cleared scrolls in the browser. Landscape on a phone, with a virtual stick.
