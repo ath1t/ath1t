@@ -22,7 +22,7 @@ Based in Myanmar. Focused on complete, maintainable implementations, free and op
 | Build | What it proves |
 | --- | --- |
 | **Glassy** | Liquid Glass for GNOME Shell: real refractive shader glass behind top bar, menus, Quick Settings, notifications, OSD and dock, with a one-line installer. |
-| **8-Bit Monster Hunter** | Game development in the browser: realistic third-person Three.js hunts, village hub, wirebug movement, companions, crafting and saves — no engine, no dependencies beyond Three.js. |
+| **MHW** | Game development in the browser: realistic third-person Three.js hunts, village hub, wirebug movement, companions, crafting and saves — no engine, no dependencies beyond Three.js. |
 | **MySub** | End-to-end automation: source aggregation, GeoIP filtering, deduplication, DNS/TCP health checks, latency ranking, country outputs, and six-hour scheduled updates. |
 | **Canva Linux App** | Desktop platform work: native file associations, system tray, offline queue with export/import, signed auto-updates, Flatpak/Snap packaging. |
 | **WorldSign** | Open-source social impact: an open sign-language dictionary built for community review with Myanmar Sign Language priority and strict data-rights rules. |
@@ -32,7 +32,7 @@ Based in Myanmar. Focused on complete, maintainable implementations, free and op
 
 ## Core stack
 
-Python · JavaScript · TypeScript · HTML · CSS · Three.js · Rust · GitHub Actions · Cloudflare · Vercel · Linux / GNOME · Docker
+Python · JavaScript · TypeScript · HTML · CSS · Three.js · Rust · GitHub Actions · Cloudflare · Vercel · Linux / GNOME
 
 ![Animated skill bars](assets/skill-bars.svg)
 
@@ -47,10 +47,10 @@ curl -fsSL https://raw.githubusercontent.com/ath1t/Glassy/main/get.sh | bash
 
 [Repository](https://github.com/ath1t/Glassy) · [Latest release v2.1.0](https://github.com/ath1t/Glassy/releases/tag/v2.1.0) · [Glassy-theme](https://github.com/ath1t/Glassy-theme)
 
-### 8-Bit Monster Hunter
+### MHW — 3D monster hunter
 A realistic third-person 3D monster hunter game in the browser (Three.js): village hub with quest board, canteen and smithy, eight hunts ending in an elder-dragon boss, wirebug silkbind movement, rideable dog and companion cat, spiribird buffs, part breaks, capture, carve loot, weapon/armor upgrades, meals, and persistent saves. Mobile-first controls with floating joystick and skill arc, forced landscape, idle-fading HUD.
 
-[Repository](https://github.com/ath1t/8bit-monster-hunter) · [Play it live](https://ath1t.github.io/8bit-monster-hunter/)
+[Repository](https://github.com/ath1t/MHW) · [Play it live](https://mhw.ath1t.workers.dev/)
 
 ### MySub
 Automated public subscription aggregator with country-specific outputs, GeoIP filtering, deduplication, DNS/TCP health checks, latency ranking, top-100 output, and Base64/plain-text public endpoints. Updates every six hours through GitHub Actions, with a live web dashboard.
@@ -63,7 +63,7 @@ Canva as a Linux desktop app: native file associations, system tray with global 
 [Repository](https://github.com/ath1t/canva-linux-app)
 
 ### WorldSign
-Open-source sign-language dictionary and learning site with Myanmar Sign Language priority, English/Burmese UI, search and filters, contribution export, and strict consent/data-rights rules for sign data, with entries open to community review. Static build for Vercel with JSON validation.
+Open-source sign-language dictionary and learning site with Myanmar Sign Language priority, English/Burmese UI, search and filters, contribution export, and strict consent/data-rights rules for sign data, with a catalog of 55,284 entries pending community review. Static build for Vercel with JSON validation.
 
 [Repository](https://github.com/ath1t/WorldSign) · [Live site](https://worldsign-theta.vercel.app)
 
