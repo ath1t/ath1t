@@ -2,7 +2,7 @@
 
 # Thio aka "Htun Thit Oo"
 
-I am jusdt a random guy based in Myanmar, open-source builder: offline-first PWAs, Linux desktop software, browser games, automation, and AI-assisted tools — built for real devices and local constraints, with honest, verified claims.
+I am just a random guy based in Myanmar, open-source builder: offline-first PWAs, Linux desktop software, browser games, automation, and AI-assisted tools — built for real devices and local constraints, with honest, verified claims.
 
 [GitHub](https://github.com/ath1t) · [Facebook Page](https://www.facebook.com/100064208765246) · [Play MHW](https://mhw.ath1t.workers.dev/) · [Star Glassy](https://github.com/ath1t/Glassy)
 
