@@ -1,6 +1,6 @@
 ![Thio animated developer header](assets/animated-header.svg)
 
-# Thio aka Htun Thit Oo
+# Thio aka "Htun Thit Oo"
 
 I am jusdt a random guy based in Myanmar, open-source builder: offline-first PWAs, Linux desktop software, browser games, automation, and AI-assisted tools — built for real devices and local constraints, with honest, verified claims.
 
