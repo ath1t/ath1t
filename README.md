@@ -4,7 +4,7 @@
 
 Myanmar-first open-source builder: offline-first PWAs, Linux desktop software, browser games, automation, and AI-assisted tools — built for real devices and local constraints, with honest, verified claims.
 
-[GitHub](https://github.com/ath1t) · [Facebook Page](https://www.facebook.com/profile.php?id=105558144839665) · [Play MHW](https://mhw.ath1t.workers.dev/) · [Star Glassy](https://github.com/ath1t/Glassy)
+[GitHub](https://github.com/ath1t) · [Facebook Page](https://www.facebook.com/100064208765246) · [Play MHW](https://mhw.ath1t.workers.dev/) · [Star Glassy](https://github.com/ath1t/Glassy)
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&duration=2600&pause=900&color=6D28D9&center=true&vCenter=true&width=820&lines=Liquid+Glass-inspired+glass+for+Ubuntu;Automation+for+public+subscriptions;A+3D+monster+hunter+in+the+browser;Offline-first+PWAs+for+real+devices;Complete+builds.+Verified+claims." alt="Animated professional highlights" />
@@ -21,7 +21,7 @@ Myanmar-first open-source builder: offline-first PWAs, Linux desktop software, b
 
 | Build | What it proves |
 | --- | --- |
-| **Glassy** | Liquid Glass for GNOME Shell: real refractive shader glass behind top bar, menus, Quick Settings, notifications, OSD and dock, with a one-line installer. |
+| **Glassy** | Liquid Glass for GNOME Shell: real refractive shader glass behind top bar, menus, Quick Settings, notifications, OSD and dock, with an inspect-first installer. |
 | **MHW** | Game development in the browser: original third-person Three.js hunts from Shadebloom Hamlet across the Verdant Rift, with Threadling movement, Soot, rideable Bramble, the Ember Forge, and browser saves. |
 | **MySub** | End-to-end automation: source aggregation, GeoIP filtering, deduplication, DNS/TCP health checks, latency ranking, country outputs (schedule currently paused). |
 | **Canva Linux App** | Desktop platform work: native file associations, system tray, offline queue, auto-updates, Flatpak/Snap packaging-ready (unpublished). |
@@ -39,7 +39,7 @@ AI/LLM APIs · Python · JavaScript · TypeScript · HTML · CSS · Three.js · 
 ## Featured projects
 
 ### Glassy — Liquid Glass for GNOME Shell
-Real refractive Liquid Glass via shaders: glass behind the top bar, menus, Quick Settings, notifications, OSD and dock. Thio's build of ryohsuke1231/liquid-glass (MIT) with a one-line installer.
+Real refractive Liquid Glass via shaders: glass behind the top bar, menus, Quick Settings, notifications, OSD and dock. Thio's build of ryohsuke1231/liquid-glass (MIT) with an inspect-first installer.
 
 ```bash
 # Inspect first, then run:
@@ -70,7 +70,7 @@ Canva as a Linux desktop app: native file associations, system tray with global 
 ### WorldSign
 Open-source, community-contributed sign-language dictionary and learning site with Myanmar Sign Language priority, English/Burmese UI, search and filters, contribution export, and strict consent/data-rights rules for sign data. Static build for Vercel with JSON validation.
 
-[Repository](https://github.com/ath1t/WorldSign)
+[Repository](https://github.com/ath1t/WorldSign) · [Live site](https://worldsign-theta.vercel.app/)
 
 ### LED Sign Board
 Responsive, offline-capable LED text signboard PWA with Myanmar/English support and local storage.
