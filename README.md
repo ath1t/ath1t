@@ -14,7 +14,7 @@ Offline-first PWAs · GNOME experiences · browser worlds · automation · AI-as
 
 > **Based in Myanmar. Open-source tooling. Products that still work when the network does not.**
 
-## Featured projects ★
+## Featured projects ⇊
 
 ### ● Glassy — Liquid Glass for GNOME Shell
 
@@ -47,7 +47,7 @@ A community-contributed sign-language dictionary prioritizing Myanmar Sign Langu
 
 [Repository](https://github.com/ath1t/WorldSign) · [Live site](https://worldsign-theta.vercel.app/)
 
-### ● MySub
+### ● MySub ★★★
 
 ![Status: Paused](https://img.shields.io/badge/status-paused-f59e0b) ![Platform: Web + Automation](https://img.shields.io/badge/platform-Web%20%2B%20Automation-334155)
 
