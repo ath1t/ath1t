@@ -16,7 +16,7 @@ Offline-first PWAs · GNOME experiences · browser worlds · automation · AI-as
 
 ## Featured projects ★
 
-### ●Glassy — Liquid Glass for GNOME Shell
+### ● Glassy — Liquid Glass for GNOME Shell
 
 ![Status: Published](https://img.shields.io/badge/status-published-16a34a) ![Platform: Linux](https://img.shields.io/badge/platform-Linux-334155)
 
@@ -29,7 +29,7 @@ less get.sh && bash get.sh
 
 [Repository](https://github.com/ath1t/Glassy) · [Latest release](https://github.com/ath1t/Glassy/releases/latest)
 
-### ●MHW — Hunters of Shadebloom
+### ● MHW — Hunters of Shadebloom
 
 ![Status: Live](https://img.shields.io/badge/status-live-16a34a) ![Platform: Browser](https://img.shields.io/badge/platform-Browser-334155)
 
@@ -39,7 +39,7 @@ A third-person Three.js hunting game set across Shadebloom Hamlet and the Verdan
 
 [Repository](https://github.com/ath1t/MHW) · [Play live](https://mhw.ath1t.workers.dev/)
 
-### ●WorldSign
+### ● WorldSign
 
 ![Status: Live](https://img.shields.io/badge/status-live-16a34a) ![Platform: Web](https://img.shields.io/badge/platform-Web-334155)
 
@@ -47,7 +47,7 @@ A community-contributed sign-language dictionary prioritizing Myanmar Sign Langu
 
 [Repository](https://github.com/ath1t/WorldSign) · [Live site](https://worldsign-theta.vercel.app/)
 
-### ●MySub
+### ● MySub
 
 ![Status: Paused](https://img.shields.io/badge/status-paused-f59e0b) ![Platform: Web + Automation](https://img.shields.io/badge/platform-Web%20%2B%20Automation-334155)
 
