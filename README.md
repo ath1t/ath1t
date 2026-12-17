@@ -1,6 +1,6 @@
 ![Thio animated developer header](assets/animated-header.svg)
 
-# `THIO` <sup>(aka)</sup>
+# `THIO`
 
 **I build useful software for constrained, real-world environments.**
 
