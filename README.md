@@ -111,10 +111,6 @@ Responsive, offline-capable LED text signboard PWA with Myanmar/English support 
   <img src="https://streak-stats.demolab.com?user=ath1t&theme=default&hide_border=true&ring=6d28d9&fire=f59e0b&currStreakLabel=6d28d9" alt="Contribution streak" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ath1t&theme=minimal&hide_border=true&color=334155&line=6d28d9&point=16a34a&area=true&area_color=ddd6fe" alt="GitHub activity graph" />
-</p>
-
 ## Working principles
 
 - Build complete solutions rather than disconnected snippets.
