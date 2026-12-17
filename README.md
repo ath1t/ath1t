@@ -49,7 +49,7 @@ A community-contributed sign-language dictionary prioritizing Myanmar Sign Langu
 
 ### ● MySub ★★★
 
-![Status: Paused](https://img.shields.io/badge/status-paused-f59e0b) ![Platform: Web + Automation](https://img.shields.io/badge/platform-Web%20%2B%20Automation-334155)
+![Status: Live](https://img.shields.io/badge/status-live-16a34a) ![Platform: Web + Automation](https://img.shields.io/badge/platform-Web%20%2B%20Automation-334155)
 
 An automated public subscription aggregator with GeoIP filtering, deduplication, DNS/TCP health checks, latency ranking, country-specific outputs, and public plain-text/Base64 endpoints.
 
