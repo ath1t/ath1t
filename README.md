@@ -14,7 +14,7 @@ Offline-first PWAs · GNOME experiences · browser worlds · automation · AI-as
 
 > **Based in Myanmar. Open-source tooling. Products that still work when the network does not.**
 
-## Featured projects
+## Featured projects ★
 
 ### Glassy — Liquid Glass for GNOME Shell
 
