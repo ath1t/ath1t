@@ -111,7 +111,7 @@ Responsive, offline-capable LED text signboard PWA with Myanmar/English support 
   <img src="https://streak-stats.demolab.com?user=ath1t&theme=default&hide_border=true&ring=6d28d9&fire=f59e0b&currStreakLabel=6d28d9" alt="Contribution streak" />
 </p>
 
-![runner](.assets/runner.svg)
+![runner](assets/runner.svg)
 
 ## Working principles
 
