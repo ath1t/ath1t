@@ -12,7 +12,7 @@ Offline-first PWAs · GNOME experiences · browser worlds · automation · AI-as
   <a href="https://github.com/ath1t/Glassy"><img alt="Try Glassy" src="https://img.shields.io/badge/Try-Glassy-2563eb?style=for-the-badge&logo=gnome"></a>
 </p>
 
-> **Myanmar roots. Open-source tooling. Products that still work when the network does not.**
+> **Myanmar based. Open-source tooling. Products that still work when the network does not.**
 
 ## Featured projects
 
