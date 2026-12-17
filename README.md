@@ -57,7 +57,7 @@ An automated public subscription aggregator with GeoIP filtering, deduplication,
 
 ![Animated project pulse](assets/project-pulse.svg)
 
-## More projects
+## ➥ More projects
 
 - [Canva Linux App](https://github.com/ath1t/canva-linux-app) — Desktop integration, offline queue, tray controls, and packaging; unpublished and uses Canva online for real editing.
 - [LED Sign Board](https://github.com/ath1t/led-signboard) — Offline-first responsive PWA with Myanmar/English support and local storage.
