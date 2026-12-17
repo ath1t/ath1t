@@ -1,10 +1,18 @@
 ![Thio animated developer header](assets/animated-header.svg)
 
-# Thio aka "Htun Thit Oo"
+# `THIO` <sup>aka</sup> **Htun Thit Oo**
 
-Open-source builder creating offline-first PWAs, Linux desktop software, browser games, automation, and AI-assisted tools for real devices and local constraints.
+**I build useful software for constrained, real-world environments.**
 
-[GitHub](https://github.com/ath1t) · [Facebook](https://www.facebook.com/100064208765246) · [Play MHW](https://mhw.ath1t.workers.dev/) · [Try Glassy](https://github.com/ath1t/Glassy)
+Offline-first PWAs · GNOME experiences · browser worlds · automation · AI-assisted tools
+
+<p>
+  <a href="https://github.com/ath1t"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-@ath1t-181717?style=for-the-badge&logo=github"></a>
+  <a href="https://mhw.ath1t.workers.dev/"><img alt="Play MHW" src="https://img.shields.io/badge/Play-MHW-7c3aed?style=for-the-badge&logo=three.js"></a>
+  <a href="https://github.com/ath1t/Glassy"><img alt="Try Glassy" src="https://img.shields.io/badge/Try-Glassy-2563eb?style=for-the-badge&logo=gnome"></a>
+</p>
+
+> **Myanmar roots. Open-source tooling. Products that still work when the network does not.**
 
 ## Featured projects
 
