@@ -2,47 +2,19 @@
 
 # Thio aka "Htun Thit Oo"
 
-I am just a random guy based in Myanmar, open-source builder: offline-first PWAs, Linux desktop software, browser games, automation, and AI-assisted tools — built for real devices and local constraints, with honest, verified claims.
+Open-source builder creating offline-first PWAs, Linux desktop software, browser games, automation, and AI-assisted tools for real devices and local constraints.
 
-[GitHub](https://github.com/ath1t) · [Facebook Page](https://www.facebook.com/100064208765246) · [Play MHW](https://mhw.ath1t.workers.dev/) · [Star Glassy](https://github.com/ath1t/Glassy)
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&duration=2600&pause=900&color=6D28D9&center=true&vCenter=true&width=820&lines=Liquid+Glass-inspired+glass+for+Ubuntu;Automation+for+public+subscriptions;A+3D+monster+hunter+in+the+browser;Offline-first+PWAs+for+real+devices;Complete+builds.+Verified+claims." alt="Animated professional highlights" />
-</p>
-
-<p align="center">
-  <a href="https://github.com/ath1t/Glassy/releases/latest"><img src="https://img.shields.io/github/v/release/ath1t/Glassy?style=for-the-badge&label=Latest%20Glassy&color=0a84ff&sort=semver" alt="Latest Glassy release" /></a>
-  <img src="https://img.shields.io/badge/Automation-GitHub%20Actions-6d28d9?style=for-the-badge" alt="GitHub Actions automation" />
-  <img src="https://img.shields.io/badge/PWA-Offline--First-16a34a?style=for-the-badge" alt="Offline-first PWA" />
-  <img src="https://img.shields.io/badge/Platforms-Web%20%7C%20Linux%20%7C%20iOS-334155?style=for-the-badge" alt="Web Linux iOS platforms" />
-</p>
-
-## Highlights
-
-| Build | What it proves |
-| --- | --- |
-| **Glassy** | Liquid Glass for GNOME Shell: real refractive shader glass behind top bar, menus, Quick Settings, notifications, OSD and dock, with an inspect-first installer. |
-| **MHW** | Game development in the browser: original third-person Three.js hunts from Shadebloom Hamlet across the Verdant Rift, with Threadling movement, Soot, rideable Bramble, the Ember Forge, and browser saves. |
-| **MySub** | End-to-end automation: source aggregation, GeoIP filtering, deduplication, DNS/TCP health checks, latency ranking, country outputs (schedule currently paused). |
-| **Canva Linux App** | Desktop platform work: native file associations, system tray, offline queue, auto-updates, Flatpak/Snap packaging-ready (unpublished). |
-| **WorldSign** | Open-source social impact: a community-contributed sign-language dictionary with Myanmar Sign Language priority and strict data-rights rules. |
-| **LED Sign Board** | Offline-first PWA thinking: responsive layout, Myanmar/English support, and local persistence. |
-
-![Animated divider](assets/animated-divider.svg)
-
-## Core stack
-
-AI/LLM APIs · Python · JavaScript · TypeScript · HTML · CSS · Three.js · Rust · GitHub Actions · Cloudflare · Vercel · Linux / GNOME · Docker
-
-![Animated skill bars](assets/skill-bars.svg)
+[GitHub](https://github.com/ath1t) · [Facebook](https://www.facebook.com/100064208765246) · [Play MHW](https://mhw.ath1t.workers.dev/) · [Try Glassy](https://github.com/ath1t/Glassy)
 
 ## Featured projects
 
 ### Glassy — Liquid Glass for GNOME Shell
-Real refractive Liquid Glass via shaders: glass behind the top bar, menus, Quick Settings, notifications, OSD and dock. Thio's build of ryohsuke1231/liquid-glass (MIT) with an inspect-first installer.
+
+![Status: Published](https://img.shields.io/badge/status-published-16a34a) ![Platform: Linux](https://img.shields.io/badge/platform-Linux-334155)
+
+A GNOME Shell extension built from `ryohsuke1231/liquid-glass` that adds shader-based refractive glass to the top bar, menus, Quick Settings, notifications, OSD, and dock. Installation is inspect-first and the repository is MIT licensed.
 
 ```bash
-# Inspect first, then run:
 curl -fsSL https://raw.githubusercontent.com/ath1t/Glassy/main/get.sh -o get.sh
 less get.sh && bash get.sh
 ```
@@ -51,72 +23,62 @@ less get.sh && bash get.sh
 
 ### MHW — Hunters of Shadebloom
 
-**[▶ Play in browser — no install](https://mhw.ath1t.workers.dev/)**
+![Status: Live](https://img.shields.io/badge/status-live-16a34a) ![Platform: Browser](https://img.shields.io/badge/platform-Browser-334155)
 
-An original third-person hunting game in the browser (Three.js): Shadebloom Hamlet, a hidden village on the edge of the Verdant Rift, with Quest Scrolls, the Steam Kitchen, and the Ember Forge. Four hunts cross one open valley with a silk-spinning Threadling, Soot the cat, and Bramble the hound to ride. Break the head or the tail, slay and carve or capture a sleeper in its nest, and store gear, meals, and cleared scrolls in the browser. Landscape on a phone, with a virtual stick.
+**[Play in browser — no install](https://mhw.ath1t.workers.dev/)**
 
-[Repository](https://github.com/ath1t/MHW) · [Play it live](https://mhw.ath1t.workers.dev/)
+A third-person Three.js hunting game set across Shadebloom Hamlet and the Verdant Rift. Hunt and capture creatures, gather resources, cook meals, forge gear, and save progress in the browser. It includes landscape controls and a virtual stick for phones.
 
-### MySub
-Automated public subscription aggregator with country-specific outputs, GeoIP filtering, deduplication, DNS/TCP health checks, latency ranking, top-100 output, and Base64/plain-text public endpoints. Designed for scheduled GitHub Actions updates (currently paused), with a live web dashboard.
-
-[Repository](https://github.com/ath1t/mysub) · [Live dashboard](https://mysub.ath1t.workers.dev/)
-
-### Canva Linux App
-Canva as a Linux desktop app: native file associations, system tray with global shortcut, local offline queue (editing still online), auto-updates, and Flatpak/Snap packaging-ready (unpublished). Real design editing still uses Canva online; OAuth integration is scaffolded for Canva Connect credentials.
-
-[Repository](https://github.com/ath1t/canva-linux-app)
+[Repository](https://github.com/ath1t/MHW) · [Play live](https://mhw.ath1t.workers.dev/)
 
 ### WorldSign
-Open-source, community-contributed sign-language dictionary and learning site with Myanmar Sign Language priority, English/Burmese UI, search and filters, contribution export, and strict consent/data-rights rules for sign data. Static build for Vercel with JSON validation.
+
+![Status: Live](https://img.shields.io/badge/status-live-16a34a) ![Platform: Web](https://img.shields.io/badge/platform-Web-334155)
+
+A community-contributed sign-language dictionary prioritizing Myanmar Sign Language, with Burmese/English interfaces, search, filtering, contribution export, and strict data-consent rules.
 
 [Repository](https://github.com/ath1t/WorldSign) · [Live site](https://worldsign-theta.vercel.app/)
 
-### LED Sign Board
-Responsive, offline-capable LED text signboard PWA with Myanmar/English support and local storage.
+### MySub
 
-[Repository](https://github.com/ath1t/led-signboard)
+![Status: Paused](https://img.shields.io/badge/status-paused-f59e0b) ![Platform: Web + Automation](https://img.shields.io/badge/platform-Web%20%2B%20Automation-334155)
+
+An automated public subscription aggregator with GeoIP filtering, deduplication, DNS/TCP health checks, latency ranking, country-specific outputs, and public plain-text/Base64 endpoints.
+
+[Repository](https://github.com/ath1t/mysub) · [Live dashboard](https://mysub.ath1t.workers.dev/)
 
 ![Animated project pulse](assets/project-pulse.svg)
 
-## Additional work
+## More projects
 
-- [MBTI tester](https://github.com/ath1t/my-mbti-test) — personality test web app
-- [Flirt Fast](https://github.com/ath1t/flirt_fast) — typing tutor mini game
-- [Loves Me Not](https://github.com/ath1t/Loves_me_not) — mini game experiment
-- [Layout Spark](https://github.com/ath1t/layout-spark) — random layout generator
-- [tg-bot](https://github.com/ath1t/tg-bot) — Telegram bot in Python
-- Private builds: an offline-first Virtual iPod Classic iOS PWA, a Cloudflare WARP config studio, and a Burmese tarot web app
+- [Canva Linux App](https://github.com/ath1t/canva-linux-app) — Desktop integration, offline queue, tray controls, and packaging; unpublished and uses Canva online for real editing.
+- [LED Sign Board](https://github.com/ath1t/led-signboard) — Offline-first responsive PWA with Myanmar/English support and local storage.
+- [MBTI Tester](https://github.com/ath1t/my-mbti-test) — Personality test web app.
+- [Flirt Fast](https://github.com/ath1t/flirt_fast) — Typing-tutor mini game.
+- [Loves Me Not](https://github.com/ath1t/Loves_me_not) — Mini-game experiment.
+- [Layout Spark](https://github.com/ath1t/layout-spark) — Random layout generator.
+- [tg-bot](https://github.com/ath1t/tg-bot) — Telegram bot written in Python.
 
-## Areas of interest
+## Current interests
 
-- Web applications and progressive web apps
-- Linux desktop software, theming, and open-source tooling
+- Offline-first web applications and progressive web apps
+- Linux desktop software, GNOME theming, and open-source tooling
 - Browser games and retro digital interfaces
 - Automation and developer tooling
 - Networking, DNS, and connectivity tools
-- Video production and content creation
-- Myanmar-first products: Burmese language, local constraints, real devices
+- Myanmar-first products for Burmese language users and real local constraints
 
-![Animated divider](assets/animated-divider.svg)
+## Core stack
 
-## GitHub activity
+AI/LLM APIs · Python · JavaScript · TypeScript · HTML · CSS · Three.js · Rust · GitHub Actions · Cloudflare · Vercel · Linux / GNOME · Docker
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ath1t&show_icons=true&theme=default&hide_border=true&title_color=6d28d9&icon_color=16a34a&text_color=334155" alt="GitHub statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ath1t&layout=compact&theme=default&hide_border=true&title_color=6d28d9&text_color=334155" alt="Most used languages" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=ath1t&theme=default&hide_border=true&ring=6d28d9&fire=f59e0b&currStreakLabel=6d28d9" alt="Contribution streak" />
-</p>
-
-![runner](assets/runner.svg)
+![Animated skill bars](assets/skill-bars.svg)
 
 ## Working principles
 
 - Build complete solutions rather than disconnected snippets.
 - Prefer simple architecture and avoid unnecessary dependencies.
-- Verify behavior before claiming it works — distinguish built, merged, deployed, published, and device-confirmed.
+- Verify behavior before claiming it works; distinguish built, merged, deployed, published, and device-confirmed states.
 - Prioritize security, maintainability, and performance.
-- Use free and open-source tools when they genuinely fit, and say plainly when something is not free.
+
+![runner](assets/runner.svg)
