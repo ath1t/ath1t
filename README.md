@@ -4,7 +4,7 @@
 
 **I build useful software for constrained, real-world environments.**
 
-Offline-first PWAs · GNOME experiences · browser worlds · automation · AI-assisted tools
+Offline-first PWAs · Linux desktop (GNOME + Hyprland) · browser worlds · automation · AI-assisted tools
 
 <p>
   <a href="https://github.com/ath1t"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-@ath1t-181717?style=for-the-badge&logo=github"></a>
@@ -16,18 +16,24 @@ Offline-first PWAs · GNOME experiences · browser worlds · automation · AI-as
 
 ## Featured projects ⤵
 
-### ● Glassy — Liquid Glass for GNOME Shell
+### ● Glassy — Liquid Glass for Linux desktops
 
-![Status: Published](https://img.shields.io/badge/status-published-16a34a) ![Platform: Linux](https://img.shields.io/badge/platform-Linux-334155)
+![Status: Published](https://img.shields.io/badge/status-published-16a34a) ![Platform: Linux](https://img.shields.io/badge/platform-Linux-334155) ![Latest release](https://img.shields.io/github/v/release/ath1t/Glassy?label=latest&color=2563eb)
 
-A GNOME Shell extension built from `ryohsuke1231/liquid-glass` that adds shader-based refractive glass to the top bar, menus, Quick Settings, notifications, OSD, and dock. Installation is inspect-first and the repository is MIT licensed.
+Liquid Glass, macOS taste, for Linux — now in three editions:
+
+- **GNOME (current, v2.9.0)** — Shell extension built from `ryohsuke1231/liquid-glass` (MIT) adding shader-based refractive glass to the top bar, menus, Quick Settings, notifications, OSD, and dock, with a modular installer and standalone dock/panel/taskbar options.
+- **Hyprland (new, unreleased)** — glass `hyprland.conf` + Quickshell glass bar for layer-shell compositors; not yet device-confirmed.
+- **Rust CLI v3 (alpha)** — `glassy-cli/` 3.0.0-alpha.1 replacing the bash installer; scaffold only, no release binary yet.
+
+Installation is inspect-first and the repository is MIT licensed.
 
 ```bash
 curl -fsSL https://raw.githubusercontent.com/ath1t/Glassy/main/get.sh -o get.sh
 less get.sh && bash get.sh
 ```
 
-[Repository](https://github.com/ath1t/Glassy) · [Latest release](https://github.com/ath1t/Glassy/releases/latest)
+[Repository](https://github.com/ath1t/Glassy) · [Latest release](https://github.com/ath1t/Glassy/releases/latest) · [Roadmap](https://github.com/ath1t/Glassy/blob/main/ROADMAP.md)
 
 ### ● MHW — Hunters of Shadebloom
 
@@ -51,7 +57,7 @@ A community-contributed sign-language dictionary prioritizing Myanmar Sign Langu
 
 ![Status: Live](https://img.shields.io/badge/status-live-16a34a) ![Platform: Web + Automation](https://img.shields.io/badge/platform-Web%20%2B%20Automation-334155)
 
-An automated public subscription aggregator with GeoIP filtering, deduplication, DNS/TCP health checks, latency ranking, country-specific outputs, and public plain-text/Base64 endpoints.
+Live Myanmar-first public subscription aggregator: scheduled GitHub Actions updates, Singapore-nearby filter, Top 100 by lowest GitHub-measured TCP latency, country outputs, and plain-text/Base64/Clash/sing-box endpoints. Third-party nodes — test in your own client; avoid sensitive logins.
 
 [Repository](https://github.com/ath1t/mysub) · [Live dashboard](https://mysub.ath1t.workers.dev/)
 
@@ -70,7 +76,7 @@ An automated public subscription aggregator with GeoIP filtering, deduplication,
 ## Current interests
 
 - Offline-first web applications and progressive web apps
-- Linux desktop software, GNOME theming, and open-source tooling
+- Linux desktop software — GNOME, Hyprland/Quickshell, Rust tooling, and open-source theming
 - Browser games and retro digital interfaces
 - Automation and developer tooling
 - Networking, DNS, and connectivity tools
@@ -78,7 +84,7 @@ An automated public subscription aggregator with GeoIP filtering, deduplication,
 
 ## Core stack
 
-AI/LLM APIs · Python · JavaScript · TypeScript · HTML · CSS · Three.js · Rust · GitHub Actions · Cloudflare · Vercel · Linux / GNOME · Docker
+AI/LLM APIs · Python · JavaScript · TypeScript · HTML · CSS · Three.js · Rust · GitHub Actions · Cloudflare · Vercel · Linux / GNOME / Hyprland · Docker
 
 ![Animated skill bars](assets/skill-bars.svg)
 
