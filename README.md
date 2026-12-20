@@ -1,8 +1,8 @@
 ![Thio animated developer header](assets/animated-header.svg)
 
-# `THIO`
+# Hey, I'm Thio 👋
 
-**I build useful software for constrained, real-world environments.**
+**I build useful software for constrained, real-world environments — and I like sharing what I learn along the way.**
 
 Offline-first PWAs · Linux desktop (GNOME + Cinnamon + Hyprland) · browser worlds · automation · AI-assisted tools
 
@@ -12,15 +12,15 @@ Offline-first PWAs · Linux desktop (GNOME + Cinnamon + Hyprland) · browser wor
   <a href="https://github.com/ath1t/Glassy"><img alt="Try Glassy" src="https://img.shields.io/badge/Try-Glassy-2563eb?style=for-the-badge&logo=gnome"></a>
 </p>
 
-> **Based in Myanmar. Open-source tooling. Products that still work when the network does not.**
+> 🇲🇲 Based in Myanmar. Open-source tooling, Myanmar-first products, and things that still work when the network does not. Say hi if you try something below!
 
-## Featured projects ⤵
+## ✨ Featured projects
 
 ### ● Glassy — Caelestia shell, one line
 
 ![Status: Experimental](https://img.shields.io/badge/status-experimental-f59e0b) ![Platform: Linux Wayland](https://img.shields.io/badge/platform-Linux%20Wayland-334155)
 
-One-line setup for the [Caelestia shell](https://github.com/caelestia-dots/shell) on Quickshell (Wayland):
+A friendly one-line setup for the [Caelestia shell](https://github.com/caelestia-dots/shell) on Quickshell (Wayland):
 
 ```bash
 curl -fsSL https://raw.githubusercontent.com/ath1t/Glassy/main/get.sh | bash
@@ -39,7 +39,7 @@ The previous Liquid Glass GNOME/Hyprland build (through v2.12.0) is archived at 
 
 **[Play in browser — no install](https://mhw.ath1t.workers.dev/)**
 
-A third-person Three.js hunting game set across Shadebloom Hamlet and the Verdant Rift. Hunt and capture creatures, gather resources, cook meals, forge gear, and save progress in the browser. It includes landscape controls and a virtual stick for phones.
+Grab a weapon and explore — a third-person Three.js hunting game set across Shadebloom Hamlet and the Verdant Rift. Hunt and capture creatures, gather resources, cook meals, forge gear, and save progress in the browser. It includes landscape controls and a virtual stick for phones.
 
 [Repository](https://github.com/ath1t/MHW) · [Play live](https://mhw.ath1t.workers.dev/)
 
@@ -61,7 +61,7 @@ Live Myanmar-first public subscription aggregator: scheduled GitHub Actions upda
 
 ![Animated project pulse](assets/project-pulse.svg)
 
-## ➥ More projects
+## 🧰 More projects
 
 - [Centered Cinnamon Dock (fork)](https://github.com/ath1t/cinnamon-spices-extensions) — v1.7 fork tested on Linux Mint 27 / Cinnamon 6.8: hidden-dock click-through, icon-flicker fix, settings and auto-hide fixes. Caution: flickering icons may occur on some themes/setups; disable zoom if it happens.
 - [Canva Linux App](https://github.com/ath1t/canva-linux-app) — Tauri desktop shell for canva.com, v1.1.0 released; offline queue and tray controls, uses Canva online for real editing.
@@ -72,7 +72,7 @@ Live Myanmar-first public subscription aggregator: scheduled GitHub Actions upda
 - [Layout Spark](https://github.com/ath1t/layout-spark) — Random layout generator.
 - [tg-bot](https://github.com/ath1t/tg-bot) — Telegram bot written in Python.
 
-## Current interests
+## 🌱 Current interests
 
 - Offline-first web applications and progressive web apps
 - Linux desktop software — GNOME, Hyprland/Quickshell, Rust tooling, and open-source theming
@@ -81,13 +81,13 @@ Live Myanmar-first public subscription aggregator: scheduled GitHub Actions upda
 - Networking, DNS, and connectivity tools
 - Myanmar-first products for Burmese language users and real local constraints
 
-## Core stack
+## 🛠️ Core stack
 
 AI/LLM APIs · Python · JavaScript · TypeScript · HTML · CSS · Three.js · Rust · GitHub Actions · Cloudflare · Vercel · Linux / GNOME / Hyprland · Docker
 
 ![Animated skill bars](assets/skill-bars.svg)
 
-## Working principles
+## 💡 Working principles
 
 - Build complete solutions rather than disconnected snippets.
 - Prefer simple architecture and avoid unnecessary dependencies.
@@ -95,3 +95,9 @@ AI/LLM APIs · Python · JavaScript · TypeScript · HTML · CSS · Three.js · 
 - Prioritize security, maintainability, and performance.
 
 ![runner](assets/runner.svg)
+
+## 🤝 Say hi / contribute
+
+Found a bug, have an idea, or just want to chat about Linux desktops, PWAs, or building for Myanmar users? Open an issue on any repo — contributions, bug reports, and stars are always welcome ⭐
+
+Thanks for stopping by!
