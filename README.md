@@ -4,7 +4,7 @@
 
 **I build useful software for constrained, real-world environments.**
 
-Offline-first PWAs · Linux desktop (GNOME + Hyprland) · browser worlds · automation · AI-assisted tools
+Offline-first PWAs · Linux desktop (GNOME + Cinnamon + Hyprland) · browser worlds · automation · AI-assisted tools
 
 <p>
   <a href="https://github.com/ath1t"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-@ath1t-181717?style=for-the-badge&logo=github"></a>
@@ -16,24 +16,22 @@ Offline-first PWAs · Linux desktop (GNOME + Hyprland) · browser worlds · auto
 
 ## Featured projects ⤵
 
-### ● Glassy — Liquid Glass for Linux desktops
+### ● Glassy — Caelestia shell, one line
 
-![Status: Published](https://img.shields.io/badge/status-published-16a34a) ![Platform: Linux](https://img.shields.io/badge/platform-Linux-334155) ![Latest release](https://img.shields.io/github/v/release/ath1t/Glassy?label=latest&color=2563eb)
+![Status: Experimental](https://img.shields.io/badge/status-experimental-f59e0b) ![Platform: Linux Wayland](https://img.shields.io/badge/platform-Linux%20Wayland-334155)
 
-Liquid Glass, macOS taste, for Linux — now in three editions:
-
-- **GNOME (current, v2.9.0)** — Shell extension built from `ryohsuke1231/liquid-glass` (MIT) adding shader-based refractive glass to the top bar, menus, Quick Settings, notifications, OSD, and dock, with a modular installer and standalone dock/panel/taskbar options.
-- **Hyprland (new, unreleased)** — glass `hyprland.conf` + Quickshell glass bar for layer-shell compositors; not yet device-confirmed.
-- **Rust CLI v3 (alpha)** — `glassy-cli/` 3.0.0-alpha.1 replacing the bash installer; scaffold only, no release binary yet.
-
-Installation is inspect-first and the repository is MIT licensed.
+One-line setup for the [Caelestia shell](https://github.com/caelestia-dots/shell) on Quickshell (Wayland):
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/ath1t/Glassy/main/get.sh -o get.sh
-less get.sh && bash get.sh
+curl -fsSL https://raw.githubusercontent.com/ath1t/Glassy/main/get.sh | bash
+quickshell -c caelestia
 ```
 
-[Repository](https://github.com/ath1t/Glassy) · [Latest release](https://github.com/ath1t/Glassy/releases/latest) · [Roadmap](https://github.com/ath1t/Glassy/blob/main/ROADMAP.md)
+> Caution: `get.sh` currently clones the shell only — it does not install Hyprland, Quickshell, Qt6, fonts, or other dependencies, so it is not a complete install on a clean machine yet.
+
+The previous Liquid Glass GNOME/Hyprland build (through v2.12.0) is archived at [Glassy-archive-2026](https://github.com/ath1t/Glassy-archive-2026).
+
+[Repository](https://github.com/ath1t/Glassy) · [Archive](https://github.com/ath1t/Glassy-archive-2026)
 
 ### ● MHW — Hunters of Shadebloom
 
@@ -57,7 +55,7 @@ A community-contributed sign-language dictionary prioritizing Myanmar Sign Langu
 
 ![Status: Live](https://img.shields.io/badge/status-live-16a34a) ![Platform: Web + Automation](https://img.shields.io/badge/platform-Web%20%2B%20Automation-334155)
 
-Live Myanmar-first public subscription aggregator: scheduled GitHub Actions updates, Singapore-nearby filter, Top 100 by lowest GitHub-measured TCP latency, country outputs, and plain-text/Base64/Clash/sing-box endpoints. Third-party nodes — test in your own client; avoid sensitive logins.
+Live Myanmar-first public subscription aggregator: scheduled GitHub Actions updates every 6 hours, Singapore-nearby filter, Top 100 by lowest GitHub-measured TCP latency, country outputs, Pyidaungsu Myanmar text, and plain-text/Base64/Clash/sing-box endpoints. Third-party nodes — test in your own client; avoid sensitive logins.
 
 [Repository](https://github.com/ath1t/mysub) · [Live dashboard](https://mysub.ath1t.workers.dev/)
 
@@ -65,7 +63,8 @@ Live Myanmar-first public subscription aggregator: scheduled GitHub Actions upda
 
 ## ➥ More projects
 
-- [Canva Linux App](https://github.com/ath1t/canva-linux-app) — Desktop integration, offline queue, tray controls, and packaging; unpublished and uses Canva online for real editing.
+- [Centered Cinnamon Dock (fork)](https://github.com/ath1t/cinnamon-spices-extensions) — v1.7 fork tested on Linux Mint 27 / Cinnamon 6.8: hidden-dock click-through, icon-flicker fix, settings and auto-hide fixes. Caution: flickering icons may occur on some themes/setups; disable zoom if it happens.
+- [Canva Linux App](https://github.com/ath1t/canva-linux-app) — Tauri desktop shell for canva.com, v1.1.0 released; offline queue and tray controls, uses Canva online for real editing.
 - [LED Sign Board](https://github.com/ath1t/led-signboard) — Offline-first responsive PWA with Myanmar/English support and local storage.
 - [MBTI Tester](https://github.com/ath1t/my-mbti-test) — Personality test web app.
 - [Flirt Fast](https://github.com/ath1t/flirt_fast) — Typing-tutor mini game.
