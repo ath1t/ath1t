@@ -63,7 +63,7 @@ Live Myanmar-first public subscription aggregator: scheduled GitHub Actions upda
 
 ## 🧰 More projects
 
-- [Centered Cinnamon Dock (fork)](https://github.com/ath1t/cinnamon-spices-extensions) — v1.7 fork tested on Linux Mint 27 / Cinnamon 6.8: hidden-dock click-through, icon-flicker fix, settings and auto-hide fixes. Caution: flickering icons may occur on some themes/setups; disable zoom if it happens.
+- [Centered Cinnamon Dock (fork)](https://github.com/ath1t/cinnamon-spices-extensions/tree/master/centered-cinnamon-dock%40mostlynick3) — v1.7 fork tested on Linux Mint 27 / Cinnamon 6.8: hidden-dock click-through, icon-flicker fix, settings and auto-hide fixes. Caution: flickering icons may occur on some themes/setups; disable zoom if it happens.
 - [Canva Linux App](https://github.com/ath1t/canva-linux-app) — Tauri desktop shell for canva.com, v1.1.0 released; offline queue and tray controls, uses Canva online for real editing.
 - [LED Sign Board](https://github.com/ath1t/led-signboard) — Offline-first responsive PWA with Myanmar/English support and local storage.
 - [MBTI Tester](https://github.com/ath1t/my-mbti-test) — Personality test web app.
@@ -75,7 +75,7 @@ Live Myanmar-first public subscription aggregator: scheduled GitHub Actions upda
 ## 🌱 Current interests
 
 - Offline-first web applications and progressive web apps
-- Linux desktop software — GNOME, Hyprland/Quickshell, Rust tooling, and open-source theming
+- Linux desktop software — GNOME, Cinnamon, Hyprland/Quickshell, Rust tooling, and open-source theming
 - Browser games and retro digital interfaces
 - Automation and developer tooling
 - Networking, DNS, and connectivity tools
@@ -83,7 +83,7 @@ Live Myanmar-first public subscription aggregator: scheduled GitHub Actions upda
 
 ## 🛠️ Core stack
 
-AI/LLM APIs · Python · JavaScript · TypeScript · HTML · CSS · Three.js · Rust · GitHub Actions · Cloudflare · Vercel · Linux / GNOME / Hyprland · Docker
+AI/LLM APIs · Python · JavaScript · TypeScript · HTML · CSS · Three.js · Rust · GitHub Actions · Cloudflare · Vercel · Linux / GNOME / Cinnamon / Hyprland · Docker
 
 ![Animated skill bars](assets/skill-bars.svg)
 
