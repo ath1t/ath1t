@@ -12,7 +12,7 @@ Offline-first PWAs · Linux desktop (GNOME + Cinnamon + Hyprland) · browser wor
   <a href="https://github.com/ath1t/Glassy"><img alt="Glassy (experimental)" src="https://img.shields.io/badge/Glassy-experimental-f59e0b?style=for-the-badge&logo=gnome"></a>
 </p>
 
-> 🇲🇲 ဟယ်လို မင်္ဂလာပါ — based in Yangon, Myanmar. Open-source tooling, Myanmar-first products, and things that still work when the network does not. Say hi if you try something below!
+> 🇲🇲 Mingalabar — Based in Yangon, Myanmar. Building open-source tooling, Myanmar-first products, and resilient, offline-first software. Feel free to reach out if you try any of the projects below.
 
 ## ✨ Featured projects
 
