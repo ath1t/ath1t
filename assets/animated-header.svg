@@ -5,6 +5,6 @@
 <circle class="orb" cx="850" cy="55" r="70" fill="#7c3aed" opacity=".45"/><circle class="orb2" cx="930" cy="165" r="55" fill="#16a34a" opacity=".35"/><circle class="orb" cx="735" cy="170" r="34" fill="#2563eb" opacity=".4"/>
 <g stroke="#334155"><path d="M0 55H1000M0 110H1000M0 165H1000M125 0V220M250 0V220M375 0V220M500 0V220M625 0V220M750 0V220M875 0V220"/></g>
 <rect class="scan" x="0" y="0" width="90" height="220" fill="#fff" opacity=".06"/>
-<text x="50" y="98" class="title">THIO</text><text x="54" y="120" class="sub">BUILDING OFFLINE-FIRST · PWAs · GNOME · WORLDS</text>
+<text x="50" y="98" class="title">THIO</text><text x="54" y="120" class="sub">OFFLINE-FIRST · PWAs · LINUX DESKTOP · WORLDS</text>
 <g><rect x="52" y="145" width="150" height="34" rx="17" fill="#1e293b"/><circle class="pulse" cx="76" cy="162" r="6" fill="#22c55e"/><text x="92" y="168" class="chip">SHIPPING</text><rect x="218" y="145" width="190" height="34" rx="17" fill="#1e293b"/><text x="242" y="168" class="chip">MYANMAR → WORLD</text><rect x="424" y="145" width="210" height="34" rx="17" fill="#1e293b"/><text x="448" y="168" class="chip">LOCAL-FIRST STACK</text></g>
 </svg>

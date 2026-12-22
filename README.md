@@ -7,12 +7,12 @@
 Offline-first PWAs · Linux desktop (GNOME + Cinnamon + Hyprland) · browser worlds · automation · AI-assisted tools
 
 <p>
-  <a href="https://github.com/ath1t"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-@ath1t-181717?style=for-the-badge&logo=github"></a>
+  <a href="https://ath1t.github.io/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-ath1t.github.io-0e9f6e?style=for-the-badge"></a>
   <a href="https://mhw.ath1t.workers.dev/"><img alt="Play MHW" src="https://img.shields.io/badge/Play-MHW-7c3aed?style=for-the-badge&logo=three.js"></a>
-  <a href="https://github.com/ath1t/Glassy"><img alt="Try Glassy" src="https://img.shields.io/badge/Try-Glassy-2563eb?style=for-the-badge&logo=gnome"></a>
+  <a href="https://github.com/ath1t/Glassy"><img alt="Glassy (experimental)" src="https://img.shields.io/badge/Glassy-experimental-f59e0b?style=for-the-badge&logo=gnome"></a>
 </p>
 
-> 🇲🇲 Based in Myanmar. Open-source tooling, Myanmar-first products, and things that still work when the network does not. Say hi if you try something below!
+> 🇲🇲 ဟယ်လို မင်္ဂလာပါ — based in Yangon, Myanmar. Open-source tooling, Myanmar-first products, and things that still work when the network does not. Say hi if you try something below!
 
 ## ✨ Featured projects
 
@@ -20,7 +20,7 @@ Offline-first PWAs · Linux desktop (GNOME + Cinnamon + Hyprland) · browser wor
 
 ![Status: Experimental](https://img.shields.io/badge/status-experimental-f59e0b) ![Platform: Linux Wayland](https://img.shields.io/badge/platform-Linux%20Wayland-334155)
 
-A friendly one-line setup for the [Caelestia shell](https://github.com/caelestia-dots/shell) on Quickshell (Wayland):
+An experimental one-line clone of the [Caelestia shell](https://github.com/caelestia-dots/shell) on Quickshell (Wayland):
 
 ```bash
 curl -fsSL https://raw.githubusercontent.com/ath1t/Glassy/main/get.sh | bash
@@ -45,17 +45,17 @@ Grab a weapon and explore — a third-person Three.js hunting game set across Sh
 
 ### ● WorldSign
 
-![Status: Live](https://img.shields.io/badge/status-live-16a34a) ![Platform: Web](https://img.shields.io/badge/platform-Web-334155)
+![Status: Live (web)](https://img.shields.io/badge/status-live%20%28web%29-16a34a) ![Platform: Web](https://img.shields.io/badge/platform-Web-334155)
 
 A community-contributed sign-language dictionary prioritizing Myanmar Sign Language, with Burmese/English interfaces, search, filtering, contribution export, and strict data-consent rules.
 
 [Repository](https://github.com/ath1t/WorldSign) · [Live site](https://worldsign-theta.vercel.app/)
 
-### ● MySub ★★★
+### ● MySub
 
 ![Status: Live](https://img.shields.io/badge/status-live-16a34a) ![Platform: Web + Automation](https://img.shields.io/badge/platform-Web%20%2B%20Automation-334155)
 
-Live Myanmar-first public subscription aggregator: scheduled GitHub Actions updates every 6 hours, Singapore-nearby filter, Top 100 by lowest GitHub-measured TCP latency, country outputs, Pyidaungsu Myanmar text, and plain-text/Base64/Clash/sing-box endpoints. Third-party nodes — test in your own client; avoid sensitive logins.
+Live Myanmar-first public subscription aggregator: scheduled GitHub Actions updates every 6 hours, Singapore-nearby filter, Top 100 by lowest GitHub-measured TCP latency, country outputs, Pyidaungsu Myanmar text, and plain-text/Base64/Clash/sing-box endpoints. Third-party nodes — test in your own client; avoid sensitive logins. In Myanmar without a VPN, use the raw/jsDelivr links in the repo README (workers.dev may be blocked); a separate Hiddify WARP subscription is also published.
 
 [Repository](https://github.com/ath1t/mysub) · [Live dashboard](https://mysub.ath1t.workers.dev/)
 
@@ -64,7 +64,7 @@ Live Myanmar-first public subscription aggregator: scheduled GitHub Actions upda
 ## 🧰 More projects
 
 - [Centered Cinnamon Dock (fork)](https://github.com/ath1t/cinnamon-spices-extensions/tree/master/centered-cinnamon-dock%40mostlynick3) — v1.7 fork tested on Linux Mint 27 / Cinnamon 6.8: hidden-dock click-through, icon-flicker fix, settings and auto-hide fixes. Caution: flickering icons may occur on some themes/setups; disable zoom if it happens.
-- [Canva Linux App](https://github.com/ath1t/canva-linux-app) — Tauri desktop shell for canva.com, v1.1.0 released; offline queue and tray controls, uses Canva online for real editing.
+- [Canva Linux App](https://github.com/ath1t/canva-linux-app) — Tauri desktop shell for canva.com, v1.1.0 released; local offline queue (not offline editing) and tray controls, uses Canva online for real editing.
 - [LED Sign Board](https://github.com/ath1t/led-signboard) — Offline-first responsive PWA with Myanmar/English support and local storage.
 - [MBTI Tester](https://github.com/ath1t/my-mbti-test) — Personality test web app.
 - [Flirt Fast](https://github.com/ath1t/flirt_fast) — Typing-tutor mini game.
@@ -85,7 +85,7 @@ Live Myanmar-first public subscription aggregator: scheduled GitHub Actions upda
 
 AI/LLM APIs · Python · JavaScript · TypeScript · HTML · CSS · Three.js · Rust · GitHub Actions · Cloudflare · Vercel · Linux / GNOME / Cinnamon / Hyprland · Docker
 
-![Animated skill bars](assets/skill-bars.svg)
+![What I build with](assets/skill-bars.svg)
 
 ## 💡 Working principles
 
@@ -94,7 +94,7 @@ AI/LLM APIs · Python · JavaScript · TypeScript · HTML · CSS · Three.js · 
 - Verify behavior before claiming it works; distinguish built, merged, deployed, published, and device-confirmed states.
 - Prioritize security, maintainability, and performance.
 
-![runner](assets/runner.svg)
+![Animated 8-bit runner collecting project coins](assets/runner.svg)
 
 ## 🤝 Say hi / contribute
 
