@@ -2,7 +2,7 @@
 
 # Hey, I'm Thio 👋
 
-**I build useful software for constrained, real-world environments — and I like sharing what I learn along the way.**
+**I'm a programming hobbyist and tech enthusiast who builds useful software for constrained, real-world environments — and shares what I learn along the way.**
 
 Offline-first PWAs · Linux desktop (GNOME + Cinnamon + Hyprland) · browser worlds · automation · AI-assisted tools
 
@@ -12,7 +12,7 @@ Offline-first PWAs · Linux desktop (GNOME + Cinnamon + Hyprland) · browser wor
   <a href="https://github.com/ath1t/Glassy"><img alt="Glassy (experimental)" src="https://img.shields.io/badge/Glassy-experimental-f59e0b?style=for-the-badge&logo=gnome"></a>
 </p>
 
-> 🇲🇲 Mingalabar — Based in Yangon, Myanmar. Building open-source tooling, Myanmar-first products, and resilient, offline-first software. Feel free to reach out if you try any of the projects below.
+> 🇲🇲 Mingalabar — Based in Yangon, Myanmar. Programming hobbyist, tech enthusiast, and open-source builder making Myanmar-first, resilient, offline-first software. Feel free to reach out if you try any of the projects below.
 
 ## ✨ Featured projects
 
