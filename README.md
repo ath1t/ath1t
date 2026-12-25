@@ -7,7 +7,7 @@
 Offline-first PWAs · Linux desktop (GNOME + Cinnamon + Hyprland) · browser worlds · automation · AI-assisted tools
 
 <p>
-  <a href="https://ath1t.github.io/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-ath1t.github.io-0e9f6e?style=for-the-badge"></a>
+  <a href="https://ath1t.is-a.dev/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-ath1t.is--a.dev-0e9f6e?style=for-the-badge"></a>
   <a href="https://mhw.ath1t.workers.dev/"><img alt="Play MHW" src="https://img.shields.io/badge/Play-MHW-7c3aed?style=for-the-badge&logo=three.js"></a>
   <a href="https://github.com/ath1t/Glassy"><img alt="Glassy (experimental)" src="https://img.shields.io/badge/Glassy-experimental-f59e0b?style=for-the-badge&logo=gnome"></a>
 </p>
@@ -23,7 +23,7 @@ Offline-first PWAs · Linux desktop (GNOME + Cinnamon + Hyprland) · browser wor
 An experimental one-line clone of the [Caelestia shell](https://github.com/caelestia-dots/shell) on Quickshell (Wayland):
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/ath1t/Glassy/main/get.sh | bash
+curl -fsSL https://raw.githubusercontent.com/ath1t/Glassy/2ed9fd3246bbbd25df96a48521895cf4d13c0475/get.sh | bash
 quickshell -c caelestia
 ```
 
@@ -70,7 +70,7 @@ Live Myanmar-first public subscription aggregator: scheduled GitHub Actions upda
 - [Flirt Fast](https://github.com/ath1t/flirt_fast) — Typing-tutor mini game.
 - [Loves Me Not](https://github.com/ath1t/Loves_me_not) — Mini-game experiment.
 - [Layout Spark](https://github.com/ath1t/layout-spark) — Random layout generator.
-- [tg-bot](https://github.com/ath1t/tg-bot) — Telegram bot written in Python.
+- [Spotify Fix Linux](https://github.com/ath1t/spotify-fix-linux) — Fix Spotify title bar on Linux Wayland via XWayland; auto-detects Flatpak, Snap, and APT/.deb, with revert.
 
 ## 🌱 Current interests
 
