@@ -66,6 +66,7 @@ Live Myanmar-first public subscription aggregator: scheduled GitHub Actions upda
 - [LED Sign Board](https://github.com/ath1t/led-signboard) — Offline-first responsive PWA with Myanmar/English support and local storage.
 - [MySub Bot](https://github.com/ath1t/mysub-bot) — Telegram bot for MySub: subscription, country and WARP links, stats and help, with a Mini App entry point.
 - [Layout Spark](https://github.com/ath1t/layout-spark) — Random poster-layout generator with 28 editorial layouts and SVG/PNG export, in a single file.
+- [Shadowrocket Myanmar Conf](https://github.com/ath1t/Shadowrocket-ADBlock-Rules-Forever) — Myanmar split config for Shadowrocket: only firewall-blocked sites go through your proxy, everything else direct, including .mm sites and Myanmar banks/wallets. English README added to the fork.
 - [Spotify Fix Linux](https://github.com/ath1t/spotify-fix-linux) — Fix Spotify title bar on Linux Wayland via XWayland; auto-detects Flatpak, Snap, and APT/.deb, with revert.
 
 ## 🌱 Current interests
