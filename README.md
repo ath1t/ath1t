@@ -7,8 +7,8 @@
 Offline-first PWAs · Linux desktop (GNOME + Cinnamon + Hyprland) · browser worlds · automation · AI-assisted tools
 
 <p>
-  <a href="https://ath1t.is-a.dev/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-ath1t.is--a.dev-0e9f6e?style=for-the-badge"></a>
-  <a href="https://ath1t.is-a.dev/MHW/"><img alt="Play MHW" src="https://img.shields.io/badge/Play-MHW-7c3aed?style=for-the-badge&logo=three.js"></a>
+  <a href="https://ath1t.is-a.dev/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-ath1t.is--a.dev-E95420?style=for-the-badge"></a>
+  <a href="https://ath1t.is-a.dev/MHW/"><img alt="Play MHW" src="https://img.shields.io/badge/Play-MHW-77216F?style=for-the-badge&logo=three.js"></a>
   <a href="https://github.com/ath1t/Glassy"><img alt="Glassy (experimental)" src="https://img.shields.io/badge/Glassy-experimental-f59e0b?style=for-the-badge&logo=gnome"></a>
 </p>
 
