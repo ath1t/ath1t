@@ -8,7 +8,7 @@ Offline-first PWAs · Linux desktop (GNOME + Cinnamon + Hyprland) · browser wor
 
 <p>
   <a href="https://ath1t.is-a.dev/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-ath1t.is--a.dev-0e9f6e?style=for-the-badge"></a>
-  <a href="https://mhw.ath1t.workers.dev/"><img alt="Play MHW" src="https://img.shields.io/badge/Play-MHW-7c3aed?style=for-the-badge&logo=three.js"></a>
+  <a href="https://ath1t.is-a.dev/MHW/"><img alt="Play MHW" src="https://img.shields.io/badge/Play-MHW-7c3aed?style=for-the-badge&logo=three.js"></a>
   <a href="https://github.com/ath1t/Glassy"><img alt="Glassy (experimental)" src="https://img.shields.io/badge/Glassy-experimental-f59e0b?style=for-the-badge&logo=gnome"></a>
 </p>
 
@@ -20,7 +20,7 @@ Offline-first PWAs · Linux desktop (GNOME + Cinnamon + Hyprland) · browser wor
 
 ![Status: Experimental](https://img.shields.io/badge/status-experimental-f59e0b) ![Platform: Linux Wayland](https://img.shields.io/badge/platform-Linux%20Wayland-334155)
 
-An experimental one-line clone of the [Caelestia shell](https://github.com/caelestia-dots/shell) on Quickshell (Wayland):
+An experimental one-line clone of the [Caelestia shell](https://github.com/caelestia-dots/shell) on Quickshell (Wayland).
 
 ```bash
 curl -fsSL https://raw.githubusercontent.com/ath1t/Glassy/2ed9fd3246bbbd25df96a48521895cf4d13c0475/get.sh | bash
@@ -29,19 +29,17 @@ quickshell -c caelestia
 
 > Caution: `get.sh` currently clones the shell only — it does not install Hyprland, Quickshell, Qt6, fonts, or other dependencies, so it is not a complete install on a clean machine yet.
 
-The previous Liquid Glass GNOME/Hyprland build (through v2.12.0) is archived at [Glassy-archive-2026](https://github.com/ath1t/Glassy-archive-2026).
-
-[Repository](https://github.com/ath1t/Glassy) · [Archive](https://github.com/ath1t/Glassy-archive-2026)
+[Repository](https://github.com/ath1t/Glassy)
 
 ### ● MHW — Hunters of Shadebloom
 
 ![Status: Live](https://img.shields.io/badge/status-live-16a34a) ![Platform: Browser](https://img.shields.io/badge/platform-Browser-334155)
 
-**[Play in browser — no install](https://mhw.ath1t.workers.dev/)**
+**[Play in browser — no install](https://ath1t.is-a.dev/MHW/)**
 
 Grab a weapon and explore — a third-person Three.js hunting game set across Shadebloom Hamlet and the Verdant Rift. Hunt and capture creatures, gather resources, cook meals, forge gear, and save progress in the browser. It includes landscape controls and a virtual stick for phones.
 
-[Repository](https://github.com/ath1t/MHW) · [Play live](https://mhw.ath1t.workers.dev/)
+[Repository](https://github.com/ath1t/MHW) · [Play live](https://ath1t.is-a.dev/MHW/)
 
 ### ● WorldSign
 
@@ -55,9 +53,9 @@ A community-contributed sign-language dictionary prioritizing Myanmar Sign Langu
 
 ![Status: Live](https://img.shields.io/badge/status-live-16a34a) ![Platform: Web + Automation](https://img.shields.io/badge/platform-Web%20%2B%20Automation-334155)
 
-Live Myanmar-first public subscription aggregator: scheduled GitHub Actions updates every 6 hours, Singapore-nearby filter, Top 100 by lowest GitHub-measured TCP latency, country outputs, Pyidaungsu Myanmar text, and plain-text/Base64/Clash/sing-box endpoints. Third-party nodes — test in your own client; avoid sensitive logins. In Myanmar without a VPN, use the raw/jsDelivr links in the repo README (workers.dev may be blocked); a separate Hiddify WARP subscription is also published.
+Live Myanmar-first public subscription aggregator: scheduled GitHub Actions updates every 6 hours, Singapore-nearby filter, Top 100 by lowest GitHub-measured TCP latency, country outputs, Pyidaungsu Myanmar text, and plain-text/Base64/Clash/sing-box endpoints. Third-party nodes — test in your own client; avoid sensitive logins. In Myanmar without a VPN, use the raw/jsDelivr links in the repo README or the Pages mirror linked below; a separate Hiddify WARP subscription is also published.
 
-[Repository](https://github.com/ath1t/mysub) · [Live dashboard](https://mysub.ath1t.workers.dev/)
+[Repository](https://github.com/ath1t/mysub) · [Live dashboard](https://ath1t.is-a.dev/mysub/)
 
 ![Animated project pulse](assets/project-pulse.svg)
 
@@ -66,10 +64,8 @@ Live Myanmar-first public subscription aggregator: scheduled GitHub Actions upda
 - [Centered Cinnamon Dock (fork)](https://github.com/ath1t/cinnamon-spices-extensions/tree/master/centered-cinnamon-dock%40mostlynick3) — v1.7 fork tested on Linux Mint 27 / Cinnamon 6.8: hidden-dock click-through, icon-flicker fix, settings and auto-hide fixes. Caution: flickering icons may occur on some themes/setups; disable zoom if it happens.
 - [Canva Linux App](https://github.com/ath1t/canva-linux-app) — Tauri desktop shell for canva.com, v1.1.0 released; local offline queue (not offline editing) and tray controls, uses Canva online for real editing.
 - [LED Sign Board](https://github.com/ath1t/led-signboard) — Offline-first responsive PWA with Myanmar/English support and local storage.
-- [MBTI Tester](https://github.com/ath1t/my-mbti-test) — Personality test web app.
-- [Flirt Fast](https://github.com/ath1t/flirt_fast) — Typing-tutor mini game.
-- [Loves Me Not](https://github.com/ath1t/Loves_me_not) — Mini-game experiment.
-- [Layout Spark](https://github.com/ath1t/layout-spark) — Random layout generator.
+- [MySub Bot](https://github.com/ath1t/mysub-bot) — Telegram bot for MySub: subscription, country and WARP links, stats and help, with a Mini App entry point.
+- [Layout Spark](https://github.com/ath1t/layout-spark) — Random poster-layout generator with 28 editorial layouts and SVG/PNG export, in a single file.
 - [Spotify Fix Linux](https://github.com/ath1t/spotify-fix-linux) — Fix Spotify title bar on Linux Wayland via XWayland; auto-detects Flatpak, Snap, and APT/.deb, with revert.
 
 ## 🌱 Current interests
